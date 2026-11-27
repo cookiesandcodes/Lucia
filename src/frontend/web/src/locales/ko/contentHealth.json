@@ -23,7 +23,7 @@
     "nested_descriptor": "콘텐츠 항목은 서로 중첩할 수 없습니다.",
     "pocket_clone_file_size": "음성 복제 파일은 비어 있지 않아야 하며 최대 25MiB여야 합니다.",
     "provenance_missing": "이 기본 제공 항목에는 라이선스 기록이 없습니다.",
-    "scene_emoji_item_removed": "이 장면 효과에는 Animama에서 더 이상 제공하지 않는 이모지 항목이 있어 그 항목 없이 재생됩니다. 크리에이터에서 열어 스티커나 이미지로 바꾸거나 제거하세요.",
+    "scene_emoji_item_removed": "이 장면 효과에는 Lucia에서 더 이상 제공하지 않는 이모지 항목이 있어 그 항목 없이 재생됩니다. 크리에이터에서 열어 스티커나 이미지로 바꾸거나 제거하세요.",
     "special_file_rejected": "일반 파일과 폴더만 스캔합니다.",
     "svg_size_limit": "SVG 이미지는 최대 32MiB여야 합니다.",
     "symlink_rejected": "심볼릭 링크는 스캔하지 않습니다.",

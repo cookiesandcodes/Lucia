@@ -12,7 +12,7 @@
         "title": "回复已中断。"
       },
       "chat_stream_interrupted": {
-        "guidance": "在 Animama 确认完成之前，连接已断开。请检查网络连接后再重新发送。",
+        "guidance": "在 Lucia 确认完成之前，连接已断开。请检查网络连接后再重新发送。",
         "title": "回复已中断。"
       },
       "chatgpt_plan_not_eligible": {
@@ -49,7 +49,7 @@
         "title": "所选模型的连接已被删除。"
       },
       "gateway_request_rejected": {
-        "guidance": "请通过已配置的应用地址打开 Animama，或重新打开桌面应用。如果问题持续，请让安装所有者检查访问设置。",
+        "guidance": "请通过已配置的应用地址打开 Lucia，或重新打开桌面应用。如果问题持续，请让安装所有者检查访问设置。",
         "title": "此安装拒绝了该请求。"
       },
       "missing_api_key": {
@@ -72,7 +72,7 @@
         "guidance": "请检查网络连接，准备好后再试。",
         "guidanceLocal": "{{localServer}} 是否正在运行？请启动它，然后再试。",
         "guidanceLocalAt": "{{localServer}} 是否正在 {{baseUrl}} 上运行？请启动它，然后再试。",
-        "title": "Animama 无法连接到{{name}}。"
+        "title": "Lucia 无法连接到{{name}}。"
       },
       "openai_not_found": {
         "guidance": "请在“$t(chatFailure.settingsPath)”中检查模型 ID，或选择其他模型。",
@@ -122,7 +122,7 @@
       "busy": {
         "guidance": "请稍后再试。",
         "guidanceWait": "请在{{wait}}后再试。",
-        "title": "Animama 当前繁忙。"
+        "title": "Lucia 当前繁忙。"
       },
       "chatLimitReached": {
         "guidance": "请继续现有的某个聊天。",
@@ -144,15 +144,15 @@
         "title": "此对话过长，超出了托管服务单轮可处理的范围。"
       },
       "trialComplete": {
-        "guidance": "下载 Animama，继续与你的 Anima 聊天。",
-        "link": "下载 Animama",
-        "title": "你的 Animama 试用已结束。"
+        "guidance": "下载 Lucia，继续与你的 Anima 聊天。",
+        "link": "下载 Lucia",
+        "title": "你的 Lucia 试用已结束。"
       }
     },
     "manageUsage": "管理用量",
     "network": {
       "guidance": "请检查网络连接以及安装是否正在运行，然后再试。",
-      "title": "Animama 无法连接到其服务。"
+      "title": "Lucia 无法连接到其服务。"
     },
     "notice": {
       "details": "详细信息",
@@ -166,7 +166,7 @@
     },
     "service": {
       "guidance": "请稍等片刻再试。如果问题持续，请检查或重启此安装的服务。",
-      "title": "Animama 的服务不可用。"
+      "title": "Lucia 的服务不可用。"
     },
     "settingsPath": "应用设置 → 模型",
     "unknown": {

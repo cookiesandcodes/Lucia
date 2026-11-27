@@ -151,10 +151,11 @@ export const ResponsiveSidebar = ({
         />
       ) : null}
       <div
+        data-expanded={open}
         aria-hidden={!isDesktop && !open}
         inert={!isDesktop && !open}
         className={cn(
-          "group/sidebar-shell short:py-2 fixed top-(--app-titlebar-height) bottom-0 left-0 z-[120] flex w-[242px] flex-shrink-0 flex-col overflow-hidden px-[6px] py-3 md:translate-x-0",
+          "lucia-sidebar group/sidebar-shell short:py-2 fixed top-(--app-titlebar-height) bottom-0 left-0 z-[120] flex w-[242px] flex-shrink-0 flex-col overflow-hidden px-[6px] py-3 md:translate-x-0",
           open
             ? "bg-sidebar/70 ring-sidebar-border/70 supports-[backdrop-filter]:bg-sidebar/60 rounded-tr-3xl rounded-br-3xl shadow-lg ring-1 backdrop-blur-xs ring-inset"
             : "border-transparent bg-transparent shadow-none",
@@ -186,8 +187,9 @@ export const SidebarLink = ({
   animateLabel?: boolean;
 } & Omit<React.ComponentProps<"a">, "href">) => {
   const { open } = useSidebar();
+  const accessibleProps = { "aria-label": link.label, ...props };
   const classNames = cn(
-    "group/sidebar flex items-center transition-colors",
+    "lucia-sidebar-row group/sidebar flex items-center transition-colors",
     open
       ? "h-[44px] w-full justify-start gap-2 rounded-md px-2.5 pr-3 hover:bg-sidebar-accent/60"
       : "h-11 w-11 justify-center rounded-full border border-border/60 bg-background/60 p-0 text-foreground/80 shadow-sm backdrop-blur-md hover:bg-muted/70 hover:text-foreground short:h-9 short:w-9",
@@ -221,12 +223,12 @@ export const SidebarLink = ({
         to="/$animaId"
         params={link.params}
         className={classNames}
-        {...props}
+        {...accessibleProps}
       >
         {content}
       </Link>
     ) : link.to === "/animas" ? (
-      <Link to="/animas" className={classNames} {...props}>
+      <Link to="/animas" className={classNames} {...accessibleProps}>
         {content}
       </Link>
     ) : link.to === "/animas/$animaId" && link.params ? (
@@ -235,16 +237,21 @@ export const SidebarLink = ({
         params={link.params}
         search={{ tab: "overview" }}
         className={classNames}
-        {...props}
+        {...accessibleProps}
       >
         {content}
       </Link>
     ) : link.to === "/library" ? (
-      <Link to="/library" search={{}} className={classNames} {...props}>
+      <Link
+        to="/library"
+        search={{}}
+        className={classNames}
+        {...accessibleProps}
+      >
         {content}
       </Link>
     ) : link.to === "/create" ? (
-      <Link to="/create" className={classNames} {...props}>
+      <Link to="/create" className={classNames} {...accessibleProps}>
         {content}
       </Link>
     ) : link.to === "/memories" ? (
@@ -252,7 +259,7 @@ export const SidebarLink = ({
         to="/memories"
         search={{ tab: "memory", mode: "manual" }}
         className={classNames}
-        {...props}
+        {...accessibleProps}
       >
         {content}
       </Link>
@@ -260,7 +267,7 @@ export const SidebarLink = ({
       <a
         href={link.href ?? "#"}
         className={classNames}
-        {...props}
+        {...accessibleProps}
         onClick={(event) => {
           if ((link.href ?? "#") === "#") {
             event.preventDefault();

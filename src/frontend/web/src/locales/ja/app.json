@@ -20,11 +20,11 @@
       "tryRecovery": "復旧を試す"
     },
     "ineligible": {
-      "description": "このアカウントはホスト版 Animama の利用対象外です。アカウントのアクセス権を確認するか、運営者にお問い合わせください。",
+      "description": "このアカウントはホスト版 Lucia の利用対象外です。アカウントのアクセス権を確認するか、運営者にお問い合わせください。",
       "title": "アカウントにアクセスできません"
     },
     "loading": {
-      "title": "Animama を準備しています…"
+      "title": "Lucia を準備しています…"
     },
     "messages": {
       "accountSetupFinishing": "アカウントの設定を完了しています…",
@@ -37,7 +37,7 @@
       "updateRequired": "このホスト型ランタイムを使うにはアプリの更新が必要です。"
     },
     "recovery": {
-      "description": "Animama はアカウントの準備を完了できませんでした。続行するには復旧を試してください。",
+      "description": "Lucia はアカウントの準備を完了できませんでした。続行するには復旧を試してください。",
       "title": "アカウントの復旧が必要です"
     },
     "restricted": {
@@ -46,21 +46,21 @@
     },
     "signInRequired": {
       "description": "サインインすると Anima、チャット、ライブラリを利用できます。",
-      "title": "Animama にサインイン"
+      "title": "Lucia にサインイン"
     },
     "signOutIncomplete": {
-      "description": "Animama はこの画面を閉じましたが、アカウントはまだサインインしたままの可能性があります。再試行してサインアウトを完了してください。",
+      "description": "Lucia はこの画面を閉じましたが、アカウントはまだサインインしたままの可能性があります。再試行してサインアウトを完了してください。",
       "title": "サインアウトが完了しませんでした"
     },
     "unavailable": {
-      "description": "Animama はランタイムに接続できませんでした。もう一度お試しください。",
+      "description": "Lucia はランタイムに接続できませんでした。もう一度お試しください。",
       "localTitle": "ローカルランタイムを利用できません",
       "title": "ランタイムを利用できません"
     }
   },
   "animas": {
     "creationUnavailable": {
-      "description": "この Animama ランタイムでは新しい Anima を作成できません。",
+      "description": "この Lucia ランタイムでは新しい Anima を作成できません。",
       "title": "Anima を作成できません"
     },
     "resolving": {
@@ -73,7 +73,7 @@
     }
   },
   "connection": {
-    "requestNotSent": "Animama に再接続しています。このリクエストは送信されていません。"
+    "requestNotSent": "Lucia に再接続しています。このリクエストは送信されていません。"
   },
   "dictation": {
     "errors": {
@@ -113,13 +113,13 @@
   },
   "launch": {
     "failed": {
-      "description": "Animama は Anima または保存された選択を読み込めませんでした。もう一度お試しください。",
+      "description": "Lucia は Anima または保存された選択を読み込めませんでした。もう一度お試しください。",
       "title": "Anima を開けませんでした"
     },
     "opening": "Anima を開いています…"
   },
   "meta": {
-    "description": "Animama — あなたの AI アバターコンパニオン。"
+    "description": "Lucia — あなたの AI アバターコンパニオン。"
   },
   "modelDownloads": {
     "items": {
@@ -133,7 +133,7 @@
     "failed": "{{item}}のダウンロードに失敗"
   },
   "notFound": {
-    "description": "このアドレスに Animama のページはありません。",
+    "description": "このアドレスに Lucia のページはありません。",
     "eyebrow": "見つかりません",
     "title": "ページが見つかりません"
   },

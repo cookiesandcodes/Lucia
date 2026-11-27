@@ -77,7 +77,7 @@ export const SidebarAnimas = () => {
               params={{ animaId: anima.id }}
               aria-label={displayName}
               className={cn(
-                "border-border/60 bg-background/60 text-foreground/80 hover:bg-muted/70 hover:text-foreground short:h-9 short:w-9 flex h-11 w-11 items-center justify-center rounded-full border p-0 shadow-sm backdrop-blur-md transition-colors",
+                "lucia-sidebar-row border-border/60 bg-background/60 text-foreground/80 hover:bg-muted/70 hover:text-foreground short:h-9 short:w-9 flex h-11 w-11 items-center justify-center rounded-full border p-0 shadow-sm backdrop-blur-md transition-colors",
                 isActive &&
                   "bg-sidebar-accent/80 text-foreground ring-sidebar-border/80 ring-1",
               )}
@@ -171,6 +171,7 @@ export const SidebarAnimas = () => {
                       to="/$animaId"
                       params={{ animaId: anima.id }}
                       {...props}
+                      className={cn(props.className, "lucia-sidebar-row")}
                     />
                   )}
                 />

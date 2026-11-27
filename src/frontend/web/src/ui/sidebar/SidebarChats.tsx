@@ -138,7 +138,7 @@ export const SidebarChats = () => {
                       }}
                       title={title}
                       className={cn(
-                        "group flex w-full items-center gap-2 rounded-md px-2 py-2 text-left text-sm",
+                        "lucia-sidebar-row group flex w-full items-center gap-2 rounded-md px-2 py-2 text-left text-sm",
                         "text-foreground/90 hover:bg-sidebar-accent/60 transition-colors",
                         "overflow-hidden",
                         isActive && "bg-sidebar-accent text-foreground",

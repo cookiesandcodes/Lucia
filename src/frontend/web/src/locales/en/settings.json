@@ -9,7 +9,7 @@
       "label": "Diagnostics"
     },
     "logs": {
-      "description": "Open the folder with Animama's logs for troubleshooting.",
+      "description": "Open the folder with Lucia's logs for troubleshooting.",
       "label": "Logs",
       "open": "Open logs folder",
       "openFailed": "The logs folder could not be opened."
@@ -124,7 +124,7 @@
         "open": "Change Avatar"
       },
       "avatar_diagnostics": {
-        "description": "See what Animama found in this Anima's Avatar, and copy a report for support.",
+        "description": "See what Lucia found in this Anima's Avatar, and copy a report for support.",
         "label": "Avatar diagnostics",
         "open": "Open diagnostics"
       },
@@ -331,7 +331,7 @@
   },
   "groups": {
     "animaDefaults": "Defaults for Animas",
-    "animama": "Animama",
+    "animama": "Lucia",
     "appData": "App data",
     "audio": "Audio",
     "avatarControls": "Avatar controls",
@@ -359,10 +359,10 @@
   },
   "launchAtLogin": {
     "blocked": {
-      "macos": "Animama will not open at login until you allow it in System Settings → General → Login Items & Extensions.",
-      "windows": "Animama will not open at login until you turn it on in Settings → Apps → Startup."
+      "macos": "Lucia will not open at login until you allow it in System Settings → General → Login Items & Extensions.",
+      "windows": "Lucia will not open at login until you turn it on in Settings → Apps → Startup."
     },
-    "description": "Open Animama automatically when you log in to your computer.",
+    "description": "Open Lucia automatically when you log in to your computer.",
     "label": "Launch at login",
     "updateFailed": "Could not change Launch at login."
   },
@@ -381,7 +381,7 @@
       "count": "{{length}}/{{max}}",
       "fieldLabel": "Display Name",
       "label": "Display name",
-      "loadFailed": "Animama could not load the local profile.",
+      "loadFailed": "Lucia could not load the local profile.",
       "loading": "Loading display name…",
       "placeholder": "Your name",
       "required": "Enter a display name between 1 and {{max}} characters.",
@@ -465,12 +465,12 @@
       "restart": "Restart to install",
       "retryDownload": "Retry download"
     },
-    "controlsUnavailable": "Update controls are temporarily unavailable. Reopen Settings or restart Animama.",
+    "controlsUnavailable": "Update controls are temporarily unavailable. Reopen Settings or restart Lucia.",
     "failures": {
       "generic": "The update could not finish. Your current app and data are preserved. Check your connection and retry.",
       "pack_in_use": "Finish active document jobs and close content previews before retrying.",
       "update_changed_check_again": "The release changed since you checked. Check again before downloading.",
-      "update_install_timeout": "The installer did not finish in time. Quit and reopen Animama; do not reset your data.",
+      "update_install_timeout": "The installer did not finish in time. Quit and reopen Lucia; do not reset your data.",
       "update_insufficient_disk": "Free more disk space, then retry. Your current app and data are unchanged.",
       "update_pack_operation_active": "Wait for the feature pack change to finish, then retry.",
       "update_pack_references_blocked": "This update cannot keep your referenced Expanded Included content. Install a compatible pack or remove those references before retrying."
@@ -484,11 +484,11 @@
       "downloaded": "Update downloaded. Restart when you’re ready.",
       "downloading": "Downloading the approved update…",
       "idle": "Checks run after startup. Downloads and restarts always need your approval.",
-      "restarting": "Finishing work and restarting Animama…",
+      "restarting": "Finishing work and restarting Lucia…",
       "up_to_date": "You’re up to date."
     },
     "title": "Desktop updates",
-    "versionTitle": "Animama {{version}}"
+    "versionTitle": "Lucia {{version}}"
   },
   "voice": {
     "capabilitiesFailed": "Could not check speech capabilities. Reopen Settings to retry.",

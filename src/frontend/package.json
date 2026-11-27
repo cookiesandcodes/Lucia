@@ -26,6 +26,7 @@
     "e2e:report": "node scripts/show-playwright-report.mjs",
     "e2e:install": "playwright install chromium",
     "web:dev": "pnpm --filter animama-web dev",
+    "ui:dev": "pnpm packages:build && pnpm --filter animama-web routes:generate && pnpm --filter animama-web exec node scripts/ui-preview.mjs",
     "speech:bench": "node scripts/speech-bench.mjs",
     "web:build": "pnpm --filter animama-web build",
     "web:build:hosted": "pnpm --filter animama-web build:hosted",

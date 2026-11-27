@@ -1,0 +1,239 @@
+/* Lucia's application skin. Shared product packages retain neutral tokens.
+   Ice blue comes from Odysseus-Lucia; graphite, silver and violet echo Koleda. */
+:root {
+  --background: #f3f6fa;
+  --foreground: #182a3c;
+  --card: #ffffff;
+  --card-foreground: #182a3c;
+  --popover: #ffffff;
+  --popover-foreground: #182a3c;
+  --primary: #19627f;
+  --primary-foreground: #ffffff;
+  --secondary: #e3eaf3;
+  --secondary-foreground: #253c52;
+  --muted: #e9eef4;
+  --muted-foreground: #53677b;
+  --accent: #ddebf3;
+  --accent-foreground: #164861;
+  --border: #cbd6e2;
+  --input: #b9c9d9;
+  --ring: #19627f;
+  --sidebar: #eaf0f6;
+  --sidebar-foreground: #30485e;
+  --sidebar-primary: #19627f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #d6e7f0;
+  --sidebar-accent-foreground: #174c65;
+  --sidebar-border: #cbd6e2;
+  --sidebar-ring: #19627f;
+  --radius: 0.375rem;
+  --lucia-violet: #7467b8;
+  --lucia-grid: rgb(58 108 148 / 0.035);
+}
+
+.dark {
+  --background: #0b1424;
+  --foreground: #e6f5ff;
+  --card: #101f34;
+  --card-foreground: #e6f5ff;
+  --popover: #122238;
+  --popover-foreground: #e6f5ff;
+  --primary: #72d6f6;
+  --primary-foreground: #081622;
+  --secondary: #192b41;
+  --secondary-foreground: #dceafa;
+  --muted: #152439;
+  --muted-foreground: #99adc3;
+  --accent: #20374b;
+  --accent-foreground: #c4efff;
+  --border: #263c54;
+  --input: #344c66;
+  --ring: #72d6f6;
+  --sidebar: #0a1220;
+  --sidebar-foreground: #b5c7db;
+  --sidebar-primary: #72d6f6;
+  --sidebar-primary-foreground: #081622;
+  --sidebar-accent: #1a3248;
+  --sidebar-accent-foreground: #e6f5ff;
+  --sidebar-border: #24364b;
+  --sidebar-ring: #72d6f6;
+  --lucia-violet: #b4a7e8;
+  --lucia-grid: rgb(114 214 246 / 0.028);
+}
+
+body {
+  font-feature-settings:
+    "ss01" on,
+    "cv11" on;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--primary) 28%, transparent);
+}
+
+.lucia-wordmark {
+  font-size: 1.4rem;
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+.lucia-sidebar {
+  --lucia-sidebar-highlight: #536f8c30;
+  --lucia-sidebar-marker: #536f8c;
+  border-right: 1px solid var(--sidebar-border);
+  border-radius: 0;
+  background: var(--sidebar);
+  box-shadow: none;
+  --tw-ring-shadow: 0 0 #0000;
+  backdrop-filter: none;
+}
+
+.lucia-sidebar a,
+.lucia-sidebar button {
+  transition-duration: 140ms;
+}
+
+.lucia-sidebar a > svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.6;
+}
+
+/* Expanded rows reach the panel edges; content keeps a shared inner gutter. */
+.lucia-sidebar {
+  padding-inline: 0;
+}
+
+.lucia-sidebar .sidebar-scrollbar-hover {
+  scrollbar-gutter: auto;
+}
+
+.lucia-sidebar[data-expanded="true"] .lucia-sidebar-header {
+  margin-inline: 6px;
+}
+
+.lucia-sidebar .flex-col:has(> .lucia-sidebar-row),
+.lucia-sidebar .animama-anima-selection {
+  gap: 0;
+}
+
+.lucia-sidebar .lucia-sidebar-row {
+  width: 100%;
+  height: 48px;
+  min-height: 48px;
+  gap: 12px;
+  padding: 0 20px;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.lucia-sidebar .lucia-sidebar-row:hover {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--sidebar-primary) 9%, transparent),
+    transparent
+  );
+}
+
+.lucia-sidebar
+  .lucia-sidebar-row:is([data-status="active"], [aria-current="true"]) {
+  color: var(--sidebar-accent-foreground);
+  background: linear-gradient(
+    90deg,
+    var(--lucia-sidebar-highlight) 0%,
+    transparent 100%
+  );
+  box-shadow: inset 2px 0 0 var(--lucia-sidebar-marker);
+}
+
+.lucia-sidebar .lucia-sidebar-row:focus-visible {
+  outline: 2px solid var(--sidebar-ring);
+  outline-offset: -3px;
+}
+
+.lucia-sidebar .lucia-sidebar-row [data-slot="avatar"] {
+  border-radius: 4px;
+}
+
+.lucia-sidebar .lucia-sidebar-row [data-slot="avatar-fallback"] {
+  border-radius: inherit;
+  background: var(--muted);
+}
+
+/* Flat, centered controls in the collapsed rail; the logo keeps its treatment. */
+.lucia-sidebar[data-expanded="false"] .lucia-sidebar-header {
+  width: 44px;
+  margin-inline: auto;
+}
+
+.lucia-sidebar[data-expanded="false"] .lucia-sidebar-row {
+  justify-content: center;
+  padding-inline: 0;
+  border: 0;
+  backdrop-filter: none;
+}
+
+.lucia-sidebar[data-expanded="false"] .lucia-sidebar-row [data-slot="avatar"] {
+  width: 32px;
+  height: 32px;
+  box-shadow: none;
+}
+
+.lucia-sidebar[data-expanded="true"] .lucia-sidebar-section-header {
+  padding-inline: 12px;
+}
+
+.lucia-section-label {
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.lucia-stage {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(
+      ellipse at 75% 10%,
+      color-mix(in srgb, var(--lucia-violet) 5%, transparent),
+      transparent 58%
+    ),
+    linear-gradient(var(--lucia-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--lucia-grid) 1px, transparent 1px);
+  background-size:
+    auto,
+    48px 48px,
+    48px 48px;
+}
+
+.lucia-header {
+  min-height: 64px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+  background: color-mix(in srgb, var(--background) 92%, transparent);
+  backdrop-filter: blur(16px);
+}
+
+.lucia-chat-input {
+  border-color: var(--input);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 8px 32px rgb(0 0 0 / 0.12);
+  backdrop-filter: none;
+}
+
+[data-slot="dialog-content"] {
+  border-color: var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 24px 100px rgb(0 0 0 / 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lucia-sidebar a,
+  .lucia-sidebar button {
+    transition: none;
+  }
+}

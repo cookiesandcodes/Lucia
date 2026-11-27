@@ -438,7 +438,7 @@ describe("operator-provided Pocket voices", () => {
     expect(html).toContain('aria-label="Clara downloaded"');
     expect(html).toContain('aria-label="Eve included"');
     expect(html).toContain(
-      "Animama no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads.",
+      "Lucia no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads.",
     );
     expect(html).not.toContain("managed by the hosted operator");
   });

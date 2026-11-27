@@ -10,11 +10,11 @@
   "ageConfirmation": {
     "agreement": "계속하면 <terms>서비스 약관</terms>에 동의하고 <privacy>개인정보 처리방침</privacy>을 읽었음을 확인하는 것입니다.",
     "backToSetup": "설정으로 돌아가기",
-    "betaNotice": "웹용 Animama는 베타 버전입니다. 데스크톱 앱에서 가장 좋은 경험을 할 수 있습니다.",
+    "betaNotice": "웹용 Lucia는 베타 버전입니다. 데스크톱 앱에서 가장 좋은 경험을 할 수 있습니다.",
     "confirm": "만 18세 이상입니다",
     "confirmAndAgree": "만 18세 이상이며 동의합니다",
     "decline": "만 18세 미만입니다",
-    "declined": "Animama는 18세 이상 성인만 사용할 수 있습니다. 채팅을 계속할 수 없습니다.",
+    "declined": "Lucia는 18세 이상 성인만 사용할 수 있습니다. 채팅을 계속할 수 없습니다.",
     "errors": {
       "capabilitiesFailed": "AI 설정을 확인하지 못했습니다. 다시 시도해 주세요.",
       "confirmFailed": "확인을 저장하지 못했습니다. 다시 시도해 주세요.",
@@ -23,7 +23,7 @@
     },
     "goBack": "뒤로",
     "heading": "시작하기 전에",
-    "notice": "Animama는 18세 이상 성인용입니다. Anima는 사람이 아니라 AI 컴패니언입니다.",
+    "notice": "Lucia는 18세 이상 성인용입니다. Anima는 사람이 아니라 AI 컴패니언입니다.",
     "opening": "여는 중…",
     "retry": "다시 시도",
     "safetyLink": "안전 및 위기 대응 프로토콜",
@@ -156,6 +156,6 @@
       "label": "표시 이름",
       "placeholder": "이름"
     },
-    "heading": "Animama가 어떻게 불러 드릴까요?"
+    "heading": "Lucia가 어떻게 불러 드릴까요?"
   }
 }

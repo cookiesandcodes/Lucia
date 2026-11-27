@@ -9,7 +9,7 @@
       "label": "诊断"
     },
     "logs": {
-      "description": "打开 Animama 的日志文件夹以排查问题。",
+      "description": "打开 Lucia 的日志文件夹以排查问题。",
       "label": "日志",
       "open": "打开日志文件夹",
       "openFailed": "无法打开日志文件夹。"
@@ -124,7 +124,7 @@
         "open": "更换虚拟形象"
       },
       "avatar_diagnostics": {
-        "description": "查看 Animama 在此 Anima 的虚拟形象中发现的内容，并复制报告以便寻求支持。",
+        "description": "查看 Lucia 在此 Anima 的虚拟形象中发现的内容，并复制报告以便寻求支持。",
         "label": "虚拟形象诊断",
         "open": "打开诊断"
       },
@@ -327,7 +327,7 @@
   },
   "groups": {
     "animaDefaults": "Anima 的默认设置",
-    "animama": "Animama",
+    "animama": "Lucia",
     "appData": "应用数据",
     "audio": "音频",
     "avatarControls": "虚拟形象控件",
@@ -355,10 +355,10 @@
   },
   "launchAtLogin": {
     "label": "登录时启动",
-    "description": "登录电脑时自动打开 Animama。",
+    "description": "登录电脑时自动打开 Lucia。",
     "blocked": {
-      "macos": "在“系统设置 → 通用 → 登录项与扩展”中允许之前，Animama 不会在登录时打开。",
-      "windows": "在“设置 → 应用 → 启动”中开启之前，Animama 不会在登录时打开。"
+      "macos": "在“系统设置 → 通用 → 登录项与扩展”中允许之前，Lucia 不会在登录时打开。",
+      "windows": "在“设置 → 应用 → 启动”中开启之前，Lucia 不会在登录时打开。"
     },
     "updateFailed": "无法更改“登录时启动”。"
   },
@@ -377,7 +377,7 @@
       "count": "{{length}}/{{max}}",
       "fieldLabel": "显示名称",
       "label": "显示名称",
-      "loadFailed": "Animama 无法加载本地个人资料。",
+      "loadFailed": "Lucia 无法加载本地个人资料。",
       "loading": "正在加载显示名称…",
       "placeholder": "你的名字",
       "required": "请输入 1 到 {{max}} 个字符的显示名称。",
@@ -459,12 +459,12 @@
       "restart": "重启以安装",
       "retryDownload": "重试下载"
     },
-    "controlsUnavailable": "更新控件暂时不可用。请重新打开设置或重启 Animama。",
+    "controlsUnavailable": "更新控件暂时不可用。请重新打开设置或重启 Lucia。",
     "failures": {
       "generic": "更新未能完成。你当前的应用和数据已保留。请检查网络连接后重试。",
       "pack_in_use": "请先完成进行中的文档任务并关闭内容预览，然后重试。",
       "update_changed_check_again": "自你检查以来，版本已发生变化。请在下载前重新检查。",
-      "update_install_timeout": "安装程序未能及时完成。请退出并重新打开 Animama；不要重置你的数据。",
+      "update_install_timeout": "安装程序未能及时完成。请退出并重新打开 Lucia；不要重置你的数据。",
       "update_insufficient_disk": "请释放更多磁盘空间，然后重试。你当前的应用和数据未被更改。",
       "update_pack_operation_active": "请等待功能包更改完成，然后重试。",
       "update_pack_references_blocked": "此更新无法保留你引用的扩展内置内容。请安装兼容的功能包或移除这些引用后再重试。"
@@ -478,11 +478,11 @@
       "downloaded": "更新已下载。准备好后请重启。",
       "downloading": "正在下载已批准的更新…",
       "idle": "启动后会检查更新。下载和重启始终需要你的批准。",
-      "restarting": "正在完成工作并重启 Animama…",
+      "restarting": "正在完成工作并重启 Lucia…",
       "up_to_date": "已是最新版本。"
     },
     "title": "桌面版更新",
-    "versionTitle": "Animama {{version}}"
+    "versionTitle": "Lucia {{version}}"
   },
   "voice": {
     "capabilitiesFailed": "无法检查语音功能。请重新打开设置以重试。",

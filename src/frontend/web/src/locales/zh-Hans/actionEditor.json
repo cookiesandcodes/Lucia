@@ -164,7 +164,7 @@
     "chooseFile": "选择 JSON 文件",
     "clipImported": "已导入 Anima 姿势片段。",
     "clipImportedDetail": "已导入 Anima 姿势片段。请在下方映射所有未解析的特效或声音。",
-    "description": "直接打开 animaPoseClip/2.0 文件，或恢复带有精确依赖项固定的 Animama 类型化项目。",
+    "description": "直接打开 animaPoseClip/2.0 文件，或恢复带有精确依赖项固定的 Lucia 类型化项目。",
     "failed": "无法导入该 JSON。",
     "importPasted": "导入粘贴的 JSON",
     "pasteLabel": "创作者 JSON 导入",

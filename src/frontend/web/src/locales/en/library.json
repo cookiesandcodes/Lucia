@@ -119,8 +119,8 @@
     },
     "avatarSettings": {
       "description": "Settings for {{name}}. They apply wherever this Avatar is used.",
-      "diagnostics": "See what Animama found in this Avatar, and copy a report for support.",
-      "diagnosticsOnly": "See what Animama found in {{name}}.",
+      "diagnostics": "See what Lucia found in this Avatar, and copy a report for support.",
+      "diagnosticsOnly": "See what Lucia found in {{name}}.",
       "model": {
         "cancel": "Cancel",
         "changed": "This Avatar changed since you chose the file. Check the details below and replace again.",
@@ -130,7 +130,7 @@
         "description": "Replace this Avatar's VRM with an updated file. Its name and settings stay.",
         "faceParts": "The face part fixes saved for the current file stop applying, and face parts are detected again.",
         "invalid": "This file cannot be used as a VRM.",
-        "keeps": "Each Anima keeps its Gestures, Reactions, Idle and voice. Animama retakes the Avatar's portrait from the new model, unless the portrait was imported.",
+        "keeps": "Each Anima keeps its Gestures, Reactions, Idle and voice. Lucia retakes the Avatar's portrait from the new model, unless the portrait was imported.",
         "label": "Model file",
         "replace": "Replace VRM",
         "replaced": "{{name}} now uses the new model.",
@@ -240,7 +240,7 @@
     },
     "back": "Back",
     "countInParentheses": "({{total}})",
-    "description": "Review the content shared through your local Animama application.",
+    "description": "Review the content shared through your local Lucia application.",
     "export": {
       "button": "Export",
       "categories": "Content categories",
@@ -283,8 +283,8 @@
       "animaNote": "Creates a fresh companion with the reviewed content and configuration.",
       "animaUnavailable": "Importing an Anima package is unavailable here. Import content or export an existing Anima instead.",
       "avatarSettingsNotStored": "This app does not keep Avatar wind and material settings, so {{names}} will use Automatic.",
-      "avatarsNotLoadable_one": "{{names}} will be imported, but this version of Animama cannot show it yet: its model uses mesh compression the app cannot decode. Avatar Diagnostics names what it needs.",
-      "avatarsNotLoadable_other": "{{names}} will be imported, but this version of Animama cannot show them yet: their models use mesh compression the app cannot decode. Avatar Diagnostics names what they need.",
+      "avatarsNotLoadable_one": "{{names}} will be imported, but this version of Lucia cannot show it yet: its model uses mesh compression the app cannot decode. Avatar Diagnostics names what it needs.",
+      "avatarsNotLoadable_other": "{{names}} will be imported, but this version of Lucia cannot show them yet: their models use mesh compression the app cannot decode. Avatar Diagnostics names what they need.",
       "beingProcessed": "This import is being processed. Check its result before continuing.",
       "button": "Import",
       "changeFile": "Change file",
@@ -377,8 +377,8 @@
       "voice_other": "Voices"
     },
     "nonPortable": {
-      "exporting": "This content comes with Animama for use here only. The person importing this package uses their own copy if they have one.",
-      "importing": "This content comes with Animama and was left out of the package. Where this app has its own copy, it is used instead.",
+      "exporting": "This content comes with Lucia for use here only. The person importing this package uses their own copy if they have one.",
+      "importing": "This content comes with Lucia and was left out of the package. Where this app has its own copy, it is used instead.",
       "rebound": "Uses this app's copy",
       "title_one": "Not included in the file ({{count}})",
       "title_other": "Not included in the file ({{count}})",

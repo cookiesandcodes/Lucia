@@ -30,7 +30,7 @@ export function SidebarSectionHeader({
   children,
 }: SidebarSectionHeaderProps) {
   return (
-    <div className="flex items-center gap-1">
+    <div className="lucia-sidebar-section-header flex items-center gap-1">
       <button
         type="button"
         aria-expanded={expanded}
@@ -41,7 +41,7 @@ export function SidebarSectionHeader({
           "text-muted-foreground hover:text-foreground focus-visible:ring-sidebar-ring transition-colors outline-none focus-visible:ring-2",
         )}
       >
-        <span>{label}</span>
+        <span className="lucia-section-label">{label}</span>
         <ChevronDown
           className={cn(
             "size-4 shrink-0 opacity-0 transition-[transform,opacity]",

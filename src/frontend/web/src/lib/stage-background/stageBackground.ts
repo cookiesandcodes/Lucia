@@ -30,9 +30,9 @@ export type StageSceneId = (typeof STAGE_SCENES)[number];
 export type StageSceneChoice = StageSceneId | "none";
 
 /** The scene an Anima without a stored choice uses in each theme. */
-export const DEFAULT_STAGE_SCENES: Record<StageTheme, StageSceneId> = {
-  light: "dreamy",
-  dark: "sakura",
+export const DEFAULT_STAGE_SCENES: Record<StageTheme, StageSceneChoice> = {
+  light: "none",
+  dark: "none",
 };
 
 /**

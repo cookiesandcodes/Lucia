@@ -168,7 +168,7 @@
       "title": "音声認識を設定"
     },
     "images": {
-      "unsupportedFormat": "{{name}} は Animama が読み込めない形式です。JPEG か PNG に変換してからもう一度お試しください。",
+      "unsupportedFormat": "{{name}} は Lucia が読み込めない形式です。JPEG か PNG に変換してからもう一度お試しください。",
       "tooLarge": "{{name}} は {{size}} を超えています。小さい画像を選んでください。",
       "tooMany_other": "1 件のメッセージに添付できる画像は {{count}} 枚までです。",
       "modelUnsupported": "このモデルは画像を見られません。画像を添付するには、画像に対応したモデルを選んでください。",

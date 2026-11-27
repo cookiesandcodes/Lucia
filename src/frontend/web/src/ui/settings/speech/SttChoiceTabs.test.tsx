@@ -23,7 +23,7 @@ vi.mock("@/query/hooks/useModelAssets", () => ({
 }));
 
 const ENDED_NOTE =
-  "Animama no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads.";
+  "Lucia no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads.";
 
 const set = (
   id: string,

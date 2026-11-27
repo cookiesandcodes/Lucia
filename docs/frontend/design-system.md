@@ -1,6 +1,6 @@
 # Design system
 
-Animama's web and desktop UI is built from Tailwind CSS v4 utilities, theme
+Lucia's web and desktop UI is built from Tailwind CSS v4 utilities, theme
 tokens and shadcn-style components. This guide records the visual rules that
 keep screens consistent. Agents should also use the `animama-ui` skill for the
 design and visual-verification workflow.
@@ -23,10 +23,22 @@ design and visual-verification workflow.
 | --- | --- |
 | `src/frontend/packages/product-ui/src/theme.css` | Color, status, radius, shadow and `text-2xs` tokens for light and dark themes |
 | `src/frontend/web/src/styles/globals.css` | Typeface, body weight and app-wide base styles |
+| `src/frontend/web/src/styles/lucia.css` | Lucia application palette and shell styling, layered after shared package defaults |
 | `src/frontend/web/src/lib/theme/appearance-overrides.ts` | Owner color overrides in Settings > Appearance |
 
 The web app consumes the built package stylesheet, so run `pnpm check` (or the
 package build) after editing `theme.css`.
+
+Lucia's dark palette uses Odysseus-Lucia's navy (`#0b1424`), ice blue
+(`#72d6f6`) and silver text (`#e6f5ff`), with restrained violet details inspired
+by Koleda/AK-12's visual references. Light mode uses cool white and blue-gray
+surfaces with a deeper blue primary for contrast. New chat stages default to
+the plain theme surface; stored scene selections and bound images still win.
+The web wordmark, page title, favicon and translated product name are Lucia.
+The active mark is `web/public/brand/lucia-skill-icon.svg`, supplied by the
+fork owner. The earlier Odysseus-Lucia mark remains as `lucia-mark.svg`.
+This frontend change does not migrate desktop profiles
+or change protocol/package identifiers.
 
 ## Color
 

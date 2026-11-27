@@ -7,8 +7,8 @@ export type AppShellSidebarLayoutStyle = CSSProperties & {
 };
 
 export const EXPANDED_SIDEBAR_WIDTH = 242;
-// The compact wrapper is 88px wide, but its visible controls end at 56px.
-export const COLLAPSED_SIDEBAR_CONTROL_INSET = 56;
+// Lucia's compact rail is opaque across its full 88px width.
+export const COLLAPSED_SIDEBAR_CONTROL_INSET = 88;
 
 type ResolveAppShellSidebarLayoutInput = {
   behavior: AppShellSidebarBehavior;

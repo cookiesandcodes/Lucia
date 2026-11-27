@@ -16,7 +16,7 @@ describe("provider-neutral chat failures", () => {
       { code: "openai_connection_error", details: ollama },
       "hello",
     );
-    expect(failure.title).toBe("Animama couldn't reach Home Ollama.");
+    expect(failure.title).toBe("Lucia couldn't reach Home Ollama.");
     expect(failure.guidance).toBe(
       "Is Ollama running at http://127.0.0.1:11434/v1? Start it, then try again.",
     );
@@ -35,7 +35,7 @@ describe("provider-neutral chat failures", () => {
       },
       "hello",
     );
-    expect(failure.title).toBe("Animama couldn't reach OpenAI.");
+    expect(failure.title).toBe("Lucia couldn't reach OpenAI.");
     expect(failure.guidance).toContain("internet connection");
   });
 
@@ -255,7 +255,7 @@ describe("hosted denials", () => {
       );
       expect(failure).toMatchObject({
         code,
-        title: "Animama is busy right now.",
+        title: "Lucia is busy right now.",
         guidance: "Try again in about 30 seconds.",
       });
       expectHostedCopy(failure);
@@ -353,8 +353,8 @@ describe("hosted denials", () => {
     const expectTrialComplete = (failure: ReturnType<typeof failureFor>) => {
       expect(failure).toMatchObject({
         code: "trial_complete",
-        title: "Your Animama trial is complete.",
-        guidance: "Download Animama to keep chatting with your Animas.",
+        title: "Your Lucia trial is complete.",
+        guidance: "Download Lucia to keep chatting with your Animas.",
       });
       expectHostedCopy(failure);
     };
@@ -377,7 +377,7 @@ describe("hosted denials", () => {
       const failure = failureFor(error);
       expectTrialComplete(failure);
       expect(failure.link).toEqual({
-        label: "Download Animama",
+        label: "Download Lucia",
         href: download,
       });
     });

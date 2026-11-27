@@ -20,16 +20,16 @@
       "tryRecovery": "尝试恢复"
     },
     "ineligible": {
-      "description": "此账户无法使用托管版 Animama。请检查账户访问权限，或联系运营方。",
+      "description": "此账户无法使用托管版 Lucia。请检查账户访问权限，或联系运营方。",
       "title": "无法访问账户"
     },
     "loading": {
-      "title": "正在准备 Animama…"
+      "title": "正在准备 Lucia…"
     },
     "messages": {
       "accountSetupFinishing": "正在完成账户设置…",
       "accountSetupRunning": "正在设置账户…",
-      "cleanupFailed": "Animama 未能从此浏览器中完全清除上一个会话。请刷新页面，或重试以继续。",
+      "cleanupFailed": "Lucia 未能从此浏览器中完全清除上一个会话。请刷新页面，或重试以继续。",
       "incompatibleCapabilities": "此托管运行时的功能与应用不兼容。",
       "signInNotFinished": "登录未完成。请重试。",
       "signInNotStarted": "无法开始登录。请重试。",
@@ -37,7 +37,7 @@
       "updateRequired": "需要更新应用才能使用此托管运行时。"
     },
     "recovery": {
-      "description": "Animama 未能完成账户准备。请尝试恢复以继续。",
+      "description": "Lucia 未能完成账户准备。请尝试恢复以继续。",
       "title": "你的账户需要恢复"
     },
     "restricted": {
@@ -46,21 +46,21 @@
     },
     "signInRequired": {
       "description": "登录后即可使用你的 Anima、聊天和资源库。",
-      "title": "登录 Animama"
+      "title": "登录 Lucia"
     },
     "signOutIncomplete": {
-      "description": "Animama 已关闭此页面，但你的账户可能仍处于登录状态。请重试以完成退出登录。",
+      "description": "Lucia 已关闭此页面，但你的账户可能仍处于登录状态。请重试以完成退出登录。",
       "title": "退出登录未完成"
     },
     "unavailable": {
-      "description": "Animama 无法连接到运行时。请重试。",
+      "description": "Lucia 无法连接到运行时。请重试。",
       "localTitle": "本地运行时不可用",
       "title": "运行时不可用"
     }
   },
   "animas": {
     "creationUnavailable": {
-      "description": "此 Animama 运行时不支持创建新的 Anima。",
+      "description": "此 Lucia 运行时不支持创建新的 Anima。",
       "title": "无法创建 Anima"
     },
     "resolving": {
@@ -73,7 +73,7 @@
     }
   },
   "connection": {
-    "requestNotSent": "Animama 正在重新连接。此请求尚未发送。"
+    "requestNotSent": "Lucia 正在重新连接。此请求尚未发送。"
   },
   "dictation": {
     "errors": {
@@ -113,13 +113,13 @@
   },
   "launch": {
     "failed": {
-      "description": "Animama 无法加载你的 Anima 或已保存的选择。请重试。",
+      "description": "Lucia 无法加载你的 Anima 或已保存的选择。请重试。",
       "title": "无法打开你的 Anima"
     },
     "opening": "正在打开你的 Anima…"
   },
   "meta": {
-    "description": "Animama，你的 AI 虚拟形象伙伴。"
+    "description": "Lucia，你的 AI 虚拟形象伙伴。"
   },
   "modelDownloads": {
     "items": {
@@ -133,7 +133,7 @@
     "failed": "{{item}}下载失败"
   },
   "notFound": {
-    "description": "此地址没有对应的 Animama 页面。",
+    "description": "此地址没有对应的 Lucia 页面。",
     "eyebrow": "未找到",
     "title": "找不到页面"
   },

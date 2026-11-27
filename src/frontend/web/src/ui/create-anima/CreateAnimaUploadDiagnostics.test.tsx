@@ -149,7 +149,7 @@ describe("Create Anima upload diagnostics", () => {
 
   it("still links a file the stage could not load to its Diagnostics", () => {
     render({ avatar: null, status: "failed" });
-    expect(status()).toBe("Animama could not load this Avatar.");
+    expect(status()).toBe("Lucia could not load this Avatar.");
     const view = [...document.body.querySelectorAll("button")].find(
       (button) => button.textContent === "View diagnostics",
     )!;

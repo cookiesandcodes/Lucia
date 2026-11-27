@@ -114,7 +114,7 @@ export function Header({
           variant="mini"
           emotionalState={emotionalState}
           beat={emotionLive ? lastEmotionEventId : null}
-          className="pointer-events-none -my-3.5 size-14 shrink-0"
+          className="invisible pointer-events-none -my-3.5 size-14 shrink-0"
         />
       ) : null}
     </button>
@@ -139,7 +139,7 @@ export function Header({
   return (
     <header
       className={cn(
-        "group flex items-center justify-between bg-transparent px-4 py-3 transition-[margin-left,width] duration-150 ease-in-out",
+        "lucia-header group flex items-center justify-between bg-transparent px-4 py-3 transition-[margin-left,width] duration-150 ease-in-out",
         className,
       )}
     >

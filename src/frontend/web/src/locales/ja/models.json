@@ -15,19 +15,19 @@
   },
   "chatgptPlan": {
     "background": {
-      "description": "Animama はエピソードのメモを自動で記憶にまとめます。オンにすると、その処理もプランの利用量に含まれます。",
+      "description": "Lucia はエピソードのメモを自動で記憶にまとめます。オンにすると、その処理もプランの利用量に含まれます。",
       "label": "自動の記憶更新にもプランを使う"
     },
     "beginFailed": "サインインを開始できませんでした。もう一度お試しください。",
     "confirmation": {
       "background": "自動の記憶更新にもプランを使う",
       "backgroundHint": "あとで「アプリ設定 → モデル」で変更できます。",
-      "description": "Animama の対象となる AI リクエストで ChatGPT プランが使われるようになりました。プランのモデルとのチャット、チャットのタイトルと要約、自分で始めた記憶の更新が対象です。この利用量は ChatGPT の設定で確認・制限できます。",
+      "description": "Lucia の対象となる AI リクエストで ChatGPT プランが使われるようになりました。プランのモデルとのチャット、チャットのタイトルと要約、自分で始めた記憶の更新が対象です。この利用量は ChatGPT の設定で確認・制限できます。",
       "gotIt": "OK",
       "title": "ChatGPT プランを使用しています"
     },
     "continue": "ChatGPT で続ける",
-    "description": "API キーなしで、ChatGPT プランに含まれる利用量を使って Animama の対象となる AI リクエストを処理します。Animama での料金はかかりません。",
+    "description": "API キーなしで、ChatGPT プランに含まれる利用量を使って Lucia の対象となる AI リクエストを処理します。Lucia での料金はかかりません。",
     "enablePlanUse": "プランの使用を有効にする",
     "failure": {
       "declined": "OpenAI でサインインがキャンセルされました。もう一度試すか、別のモデル接続を使えます。",
@@ -54,14 +54,14 @@
     "signInRequired": "OpenAI がこのセッションを終了しました。プランを使い続けるには、もう一度サインインしてください。",
     "signOut": "サインアウト",
     "signOutFailed": "サインアウトできませんでした。もう一度お試しください。",
-    "signOutUnconfirmed": "Animama ではサインアウトしましたが、OpenAI からセッション終了の確認がありませんでした。ChatGPT の設定で Animama の接続を解除できます。",
+    "signOutUnconfirmed": "Lucia ではサインアウトしましたが、OpenAI からセッション終了の確認がありませんでした。ChatGPT の設定で Lucia の接続を解除できます。",
     "signedIn": "サインイン済み",
     "signedInAs": "{{email}} でサインイン中",
     "signedOut": "ChatGPT からサインアウトしました",
     "title": "ChatGPT プランを使う",
     "unavailable": {
-      "remoteOrigin": "Animama を実行しているコンピューターのブラウザーからサインインしてください。OpenAI はそのコンピューターにしか戻れません。",
-      "secureStorage": "安全な保存領域を利用できないため、Animama は ChatGPT のサインインを保持できません。Animama を再起動してもう一度お試しください。"
+      "remoteOrigin": "Lucia を実行しているコンピューターのブラウザーからサインインしてください。OpenAI はそのコンピューターにしか戻れません。",
+      "secureStorage": "安全な保存領域を利用できないため、Lucia は ChatGPT のサインインを保持できません。Lucia を再起動してもう一度お試しください。"
     },
     "waiting": "ブラウザーでサインインを完了してください。このページは自動で先へ進みます。"
   },
@@ -433,6 +433,6 @@
     }
   },
   "downloadsEnded": {
-    "note": "Animama はモデルのダウンロード提供を終了しました。ダウンロード済みのものは引き続き使えます。チャット、アバター、同梱の音声にダウンロードは必要ありません。"
+    "note": "Lucia はモデルのダウンロード提供を終了しました。ダウンロード済みのものは引き続き使えます。チャット、アバター、同梱の音声にダウンロードは必要ありません。"
   }
 }

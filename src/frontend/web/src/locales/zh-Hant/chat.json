@@ -168,7 +168,7 @@
       "title": "設定語音辨識"
     },
     "images": {
-      "unsupportedFormat": "Animama 無法讀取 {{name}} 的格式。請將其轉換為 JPEG 或 PNG 後再試一次。",
+      "unsupportedFormat": "Lucia 無法讀取 {{name}} 的格式。請將其轉換為 JPEG 或 PNG 後再試一次。",
       "tooLarge": "{{name}} 超過 {{size}}。請選擇較小的圖片。",
       "tooMany_other": "一則訊息最多可附帶 {{count}} 張圖片。",
       "modelUnsupported": "此模型無法查看圖片。若要附加圖片，請選擇支援圖片的模型。",

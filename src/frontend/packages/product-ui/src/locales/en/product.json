@@ -16,7 +16,7 @@
         "title": "An attached image is no longer available."
       },
       "chat_stream_interrupted": {
-        "guidance": "The connection ended before Animama confirmed completion. Check your connection before sending again.",
+        "guidance": "The connection ended before Lucia confirmed completion. Check your connection before sending again.",
         "title": "The reply was interrupted."
       },
       "chatgpt_plan_not_eligible": {
@@ -53,7 +53,7 @@
         "title": "The selected model's connection was removed."
       },
       "gateway_request_rejected": {
-        "guidance": "Open Animama at its configured application address, or reopen the desktop app. Ask the installation owner to check access settings if this continues.",
+        "guidance": "Open Lucia at its configured application address, or reopen the desktop app. Ask the installation owner to check access settings if this continues.",
         "title": "This installation refused the request."
       },
       "missing_api_key": {
@@ -80,7 +80,7 @@
         "guidance": "Check your internet connection and try again when you're ready.",
         "guidanceLocal": "Is {{localServer}} running? Start it, then try again.",
         "guidanceLocalAt": "Is {{localServer}} running at {{baseUrl}}? Start it, then try again.",
-        "title": "Animama couldn't reach {{name}}."
+        "title": "Lucia couldn't reach {{name}}."
       },
       "openai_not_found": {
         "guidance": "Check the model ID in $t(chatFailure.settingsPath) or select another model.",
@@ -122,7 +122,7 @@
       "busy": {
         "guidance": "Try again in a moment.",
         "guidanceWait": "Try again in {{wait}}.",
-        "title": "Animama is busy right now."
+        "title": "Lucia is busy right now."
       },
       "chatLimitReached": {
         "guidance": "Continue one of your existing chats.",
@@ -144,15 +144,15 @@
         "title": "This conversation is too long for one hosted turn."
       },
       "trialComplete": {
-        "guidance": "Download Animama to keep chatting with your Animas.",
-        "link": "Download Animama",
-        "title": "Your Animama trial is complete."
+        "guidance": "Download Lucia to keep chatting with your Animas.",
+        "link": "Download Lucia",
+        "title": "Your Lucia trial is complete."
       }
     },
     "manageUsage": "Manage usage",
     "network": {
       "guidance": "Check your connection and whether the installation is running, then try again.",
-      "title": "Animama couldn't connect to its service."
+      "title": "Lucia couldn't connect to its service."
     },
     "notice": {
       "details": "Details",
@@ -167,7 +167,7 @@
     },
     "service": {
       "guidance": "Wait a little, then try again. If this continues, check or restart the installation's service.",
-      "title": "Animama's service is unavailable."
+      "title": "Lucia's service is unavailable."
     },
     "settingsPath": "App Settings → Models",
     "unknown": {

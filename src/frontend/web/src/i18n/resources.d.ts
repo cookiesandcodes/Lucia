@@ -169,7 +169,7 @@ export default interface Resources {
       "chooseFile": "Choose JSON file",
       "clipImported": "Anima Pose Clip imported.",
       "clipImportedDetail": "Anima Pose Clip imported. Map any unresolved effects or sounds below.",
-      "description": "Open an animaPoseClip/2.0 file directly or restore an Animama typed project with exact dependency pins.",
+      "description": "Open an animaPoseClip/2.0 file directly or restore an Lucia typed project with exact dependency pins.",
       "failed": "The JSON could not be imported.",
       "importPasted": "Import pasted JSON",
       "pasteLabel": "Creator JSON import",
@@ -566,7 +566,7 @@ export default interface Resources {
       "copied": "Report copied.",
       "copyFailed": "Could not copy to the clipboard.",
       "copyReport": "Copy report",
-      "description": "What Animama found in this Avatar's file and how it plays it.",
+      "description": "What Lucia found in this Avatar's file and how it plays it.",
       "expressions": {
         "arkit": "ARKit face shapes",
         "arkitValue": "{{resolved}} of {{total}}",
@@ -675,8 +675,8 @@ export default interface Resources {
         "face_parts_whole_body_head_missing": "One mesh part holds the whole body, but no forward-facing part of it skinned to the head bone moves when the model blinks or opens its mouth, so its face cannot be found and Avatar Effects on the face are skipped.",
         "file_unavailable": "The Avatar file could not be downloaded.",
         "file_unreadable": "The Avatar file is not a readable glTF or VRM file.",
-        "humanoid_bones_remapped_one": "{{count}} humanoid bone pointed at a bone that moves no part of the model, so Animama uses the bone beside it that the mesh follows.",
-        "humanoid_bones_remapped_other": "{{count}} humanoid bones pointed at bones that move no part of the model, so Animama uses the bones beside them that the mesh follows.",
+        "humanoid_bones_remapped_one": "{{count}} humanoid bone pointed at a bone that moves no part of the model, so Lucia uses the bone beside it that the mesh follows.",
+        "humanoid_bones_remapped_other": "{{count}} humanoid bones pointed at bones that move no part of the model, so Lucia uses the bones beside them that the mesh follows.",
         "humanoid_bones_unweighted_one": "{{count}} humanoid bone moves no part of the model, and no bone beside it that the mesh follows could replace it, so motion on it does not show.",
         "humanoid_bones_unweighted_other": "{{count}} humanoid bones move no part of the model, and no bones beside them that the mesh follows could replace them, so motion on them does not show.",
         "iris_hide_unavailable": "Content asked to hide the irises (Fcl_EYE_Iris_Hide), but no iris mesh part of this Avatar can be hidden: none was found, or it shares a mesh part with the face skin.",
@@ -684,7 +684,7 @@ export default interface Resources {
         "landmarks_eyes_missing": "No eyes were found on the face, so eye effects are unavailable.",
         "landmarks_face_bounds_failed": "The face skin could not be measured.",
         "landmarks_face_skin_missing": "No face skin was found, so face landmarks are unavailable.",
-        "materials_unlit": "Every material in this file ignores light, so it looks flat as made. Animama adds toon shading and outlines unless the Avatar's Materials setting is Simple.",
+        "materials_unlit": "Every material in this file ignores light, so it looks flat as made. Lucia adds toon shading and outlines unless the Avatar's Materials setting is Simple.",
         "morph_target_names_mismatched_one": "{{count}} mesh stores shape key names that disagree with each other or with its shape keys, so those shape keys stay unnamed and any MMD morphs or ARKit shapes among them cannot be used.",
         "morph_target_names_mismatched_other": "{{count}} meshes store shape key names that disagree with each other or with their shape keys, so those shape keys stay unnamed and any MMD morphs or ARKit shapes among them cannot be used.",
         "scene_bindings_unavailable": "The loaded model's mesh parts could not be listed.",
@@ -1226,16 +1226,16 @@ export default interface Resources {
         "tryRecovery": "Try recovery"
       },
       "ineligible": {
-        "description": "This account is not eligible for hosted Animama. Check your account access or contact the operator.",
+        "description": "This account is not eligible for hosted Lucia. Check your account access or contact the operator.",
         "title": "Account access is not available"
       },
       "loading": {
-        "title": "Preparing Animama…"
+        "title": "Preparing Lucia…"
       },
       "messages": {
         "accountSetupFinishing": "Finishing setting up your account…",
         "accountSetupRunning": "Setting up your account…",
-        "cleanupFailed": "Animama could not finish clearing the previous session from this browser. Reload the page, or try again to continue.",
+        "cleanupFailed": "Lucia could not finish clearing the previous session from this browser. Reload the page, or try again to continue.",
         "incompatibleCapabilities": "This hosted runtime has incompatible application capabilities.",
         "signInNotFinished": "Sign-in did not finish. Please try again.",
         "signInNotStarted": "Sign-in could not be started. Please try again.",
@@ -1243,7 +1243,7 @@ export default interface Resources {
         "updateRequired": "This hosted runtime needs an application update."
       },
       "recovery": {
-        "description": "Animama could not finish preparing your account. Try recovery to continue.",
+        "description": "Lucia could not finish preparing your account. Try recovery to continue.",
         "title": "Your account needs recovery"
       },
       "restricted": {
@@ -1252,21 +1252,21 @@ export default interface Resources {
       },
       "signInRequired": {
         "description": "Sign in to access your Animas, chats and Library.",
-        "title": "Sign in to Animama"
+        "title": "Sign in to Lucia"
       },
       "signOutIncomplete": {
-        "description": "Animama closed this view, but your account may still be signed in. Try again to finish signing out.",
+        "description": "Lucia closed this view, but your account may still be signed in. Try again to finish signing out.",
         "title": "Sign-out did not complete"
       },
       "unavailable": {
-        "description": "Animama could not reach the runtime. Please try again.",
+        "description": "Lucia could not reach the runtime. Please try again.",
         "localTitle": "Local runtime unavailable",
         "title": "Runtime unavailable"
       }
     },
     "animas": {
       "creationUnavailable": {
-        "description": "This Animama runtime does not offer creating new Animas.",
+        "description": "This Lucia runtime does not offer creating new Animas.",
         "title": "Anima creation is not available"
       },
       "resolving": {
@@ -1279,7 +1279,7 @@ export default interface Resources {
       }
     },
     "connection": {
-      "requestNotSent": "Animama is reconnecting. This request has not been sent."
+      "requestNotSent": "Lucia is reconnecting. This request has not been sent."
     },
     "dictation": {
       "errors": {
@@ -1319,13 +1319,13 @@ export default interface Resources {
     },
     "launch": {
       "failed": {
-        "description": "Animama could not load your Animas or saved selection. Please try again.",
+        "description": "Lucia could not load your Animas or saved selection. Please try again.",
         "title": "Your Anima could not be opened"
       },
       "opening": "Opening your Anima…"
     },
     "meta": {
-      "description": "Animama, your AI avatar companion."
+      "description": "Lucia, your AI avatar companion."
     },
     "modelDownloads": {
       "failed": "{{item}} download failed",
@@ -1339,7 +1339,7 @@ export default interface Resources {
       "ready": "{{item}} ready"
     },
     "notFound": {
-      "description": "This address does not lead to an Animama page.",
+      "description": "This address does not lead to an Lucia page.",
       "eyebrow": "Not found",
       "title": "Page not found"
     },
@@ -1557,7 +1557,7 @@ export default interface Resources {
         "tooLarge": "{{name}} is larger than {{size}}. Choose a smaller image.",
         "tooMany_one": "A message can carry up to {{count}} image.",
         "tooMany_other": "A message can carry up to {{count}} images.",
-        "unsupportedFormat": "{{name}} is in a format Animama can't read. Convert it to JPEG or PNG and try again."
+        "unsupportedFormat": "{{name}} is in a format Lucia can't read. Convert it to JPEG or PNG and try again."
       },
       "model": {
         "back": "Back to model and reasoning",
@@ -1727,7 +1727,7 @@ export default interface Resources {
       "show": "Show"
     },
     "connection": {
-      "reconnecting": "Reconnecting to Animama. Requests are paused; saved creator drafts are kept if you reload, unsent chat text is not."
+      "reconnecting": "Reconnecting to Lucia. Requests are paused; saved creator drafts are kept if you reload, unsent chat text is not."
     }
   },
   "components": {
@@ -1743,7 +1743,7 @@ export default interface Resources {
       "upload": "Upload image"
     },
     "logo": {
-      "label": "Animama"
+      "label": "Lucia"
     },
     "modelSelector": {
       "providerLogo": "{{provider}} provider",
@@ -1784,7 +1784,7 @@ export default interface Resources {
       "nested_descriptor": "Content entries cannot be nested inside one another.",
       "pocket_clone_file_size": "Voice clone files must be nonempty and at most 25 MiB.",
       "provenance_missing": "This Included entry has no license record.",
-      "scene_emoji_item_removed": "This Scene Effect has an emoji item, which Animama no longer provides; it plays without it. Open it in its creator to replace the item with a sticker or image, or remove it.",
+      "scene_emoji_item_removed": "This Scene Effect has an emoji item, which Lucia no longer provides; it plays without it. Open it in its creator to replace the item with a sticker or image, or remove it.",
       "special_file_rejected": "Only ordinary files and folders are scanned.",
       "svg_size_limit": "SVG images must be at most 32 MiB.",
       "symlink_rejected": "Symbolic links are not scanned.",
@@ -1887,7 +1887,7 @@ export default interface Resources {
       },
       "diagnostics": {
         "checking": "Checking this Avatar…",
-        "failed": "Animama could not load this Avatar.",
+        "failed": "Lucia could not load this Avatar.",
         "noProblems": "No problems found.",
         "problems_one": "{{count}} problem found.",
         "problems_other": "{{count}} problems found.",
@@ -1901,7 +1901,7 @@ export default interface Resources {
       "label": "Avatar selection",
       "loadFailed": "Avatars could not be loaded. Your selection is preserved.",
       "loading": "Loading Avatars…",
-      "mmdHint": "Have a MikuMikuDance (.pmx) model? Convert it to VRM with <link>Animama Avatar Converter</link>, then upload the VRM.",
+      "mmdHint": "Have a MikuMikuDance (.pmx) model? Convert it to VRM with <link>Lucia Avatar Converter</link>, then upload the VRM.",
       "nameUsed": "That name is already used. Enter a new name, or explicitly replace the matching Avatar below. An Avatar used by a live Anima cannot be replaced here.",
       "needsAttention": "This Avatar needs attention. Choose another source or retry.",
       "noMatches": "No matching Avatars. Your selected Avatar has not changed.",
@@ -2484,9 +2484,9 @@ export default interface Resources {
         "typeInvalid": "Choose one PNG, JPEG, or WebP image."
       },
       "import": {
-        "description": "Paste an Animama Avatar Effect editor document. Image bytes must be reselected.",
+        "description": "Paste an Lucia Avatar Effect editor document. Image bytes must be reselected.",
         "earlierFormat": "This document uses the earlier Avatar Effect editor format, which this creator no longer opens. Open the saved effect from the Library instead.",
-        "notDocument": "This is not an Animama Avatar Effect editor document.",
+        "notDocument": "This is not an Lucia Avatar Effect editor document.",
         "reselectImages": "Reselect the imported document's images before saving.",
         "title": "Import Avatar Effect JSON"
       },
@@ -3102,15 +3102,15 @@ export default interface Resources {
         "unreadable": "The image is not a readable PNG, JPEG or WebP file."
       },
       "import": {
-        "description": "Paste an Animama Scene Effect editor document. Private image bytes must be reselected.",
-        "notDocument": "This is not an Animama Scene Effect editor document.",
+        "description": "Paste an Lucia Scene Effect editor document. Private image bytes must be reselected.",
+        "notDocument": "This is not an Lucia Scene Effect editor document.",
         "reselectImages": "Reselect the imported document's private images before saving.",
         "title": "Import Scene Effect JSON",
         "unsupportedSchema": "The Scene Effect editor schema is unsupported."
       },
       "items": {
         "addImage": "Add private image",
-        "emojiRemoved": "Animama no longer provides emoji items. Replace each with a sticker or image, or remove it, before saving.",
+        "emojiRemoved": "Lucia no longer provides emoji items. Replace each with a sticker or image, or remove it, before saving.",
         "empty": "Add a sticker or private image.",
         "missingEmoji": "Missing emoji",
         "moveDown": "Move {{name}} down",
@@ -3256,8 +3256,8 @@ export default interface Resources {
         "gradientStopColor": "Choose a six-digit hex gradient stop color.",
         "imageType": "{{file}} is not PNG, JPEG, WebP, or SVG.",
         "imagesTooLarge": "Private Scene images must total {{size}} or less.",
-        "legacyEmoji": "{{label}} is an emoji, which Animama no longer provides. Replace it with a sticker or image, or remove it.",
-        "legacyEmojiUnnamed": "This item is an emoji, which Animama no longer provides. Replace it with a sticker or image, or remove it.",
+        "legacyEmoji": "{{label}} is an emoji, which Lucia no longer provides. Replace it with a sticker or image, or remove it.",
+        "legacyEmojiUnnamed": "This item is an emoji, which Lucia no longer provides. Replace it with a sticker or image, or remove it.",
         "lineColor": "Choose a six-digit hex line color.",
         "manualTarget": "The manual target must stay within the normalized viewport.",
         "minAboveMax": "{{setting}}: the minimum cannot exceed the maximum.",
@@ -3469,11 +3469,11 @@ export default interface Resources {
       "duplicate_companion_path": "Two files would be saved to the same path. Rename one of them and retry. Your draft is preserved.",
       "invalid_companion_paths": "One or more companion file paths are invalid. Rename the affected files and retry. Your draft is preserved.",
       "invalid_entry_name": "Use a name that starts with a letter or number (in any script) and contains only letters, numbers, spaces, periods, underscores or hyphens. Your draft is preserved.",
-      "network": "Animama could not be reached. Check that the local stack is running, then retry. Your draft is preserved.",
+      "network": "Lucia could not be reached. Check that the local stack is running, then retry. Your draft is preserved.",
       "saved_content_invalid": "The saved files did not produce a valid content item. Correct the source and retry. Your draft is preserved.",
       "standalone_extension_change_requires_new_item": "Changing the primary file type requires saving this as a new item. Your draft is preserved.",
       "standalone_requires_one_file": "This content kind requires exactly one primary file. Choose a single file and retry. Your draft is preserved.",
-      "unexpected": "Animama encountered an unexpected error while saving. Your draft is preserved; retry or check the backend logs.",
+      "unexpected": "Lucia encountered an unexpected error while saving. Your draft is preserved; retry or check the backend logs.",
       "unsupported_standalone_extension": "This file type is not supported for this content kind. Choose a supported export format. Your draft is preserved.",
       "validationFailed": "Content validation failed: {{explanation}} Correct the source and retry. Your draft is preserved.",
       "validationFailedUnexplained": "The content did not pass validation. Correct the source and retry. Your draft is preserved."
@@ -3642,7 +3642,7 @@ export default interface Resources {
     "sharing": {
       "clip_format_unsupported": "This package contains a clip in an unsupported format, such as the retired animaPoseClip/1.0. Only animaPoseClip/2.0 clips can be imported or exported.",
       "dependencyMissingItems": "Some content uses an Included effect that was removed. Open it in its creator, map or remove those effect events, then export: {{items, list(style: narrow)}}.",
-      "nonPortableItems": "Some content comes with Animama for use only where it is installed, so it can't be exported or imported: {{items, list(style: narrow)}}.",
+      "nonPortableItems": "Some content comes with Lucia for use only where it is installed, so it can't be exported or imported: {{items, list(style: narrow)}}.",
       "package_anima_import_unavailable": "Anima creation is not ready on this installation. Check the default model settings, then refresh the review.",
       "package_dependency_missing": "Some content uses an Included effect that was removed. Open it in its creator, map or remove those effect events, then export.",
       "package_destination_changed": "Your Library changed. Refresh the import review to see the new names before importing.",
@@ -3650,9 +3650,9 @@ export default interface Resources {
       "package_export_expired": "This export expired. Go back and prepare a new review.",
       "package_export_source_changed": "Selected content changed. Refresh the summary and review it again.",
       "package_export_unavailable": "This export is no longer available. Go back and prepare a new review.",
-      "package_invalid": "This ZIP does not contain a supported Animama package. Choose a ZIP exported from Animama.",
+      "package_invalid": "This ZIP does not contain a supported Lucia package. Choose a ZIP exported from Lucia.",
       "package_name_exhausted": "An imported name cannot be suffixed safely. Rename the source content and export it again.",
-      "package_non_portable": "Some content comes with Animama for use only where it is installed, so it can't be exported or imported.",
+      "package_non_portable": "Some content comes with Lucia for use only where it is installed, so it can't be exported or imported.",
       "package_part_changed": "This file differs from the interrupted upload. Choose the original file or discard this import.",
       "package_prerequisite_changed": "Anima settings changed. Refresh the review before importing.",
       "package_request_invalid": "This package request is invalid. Review your selection and try again.",
@@ -3664,17 +3664,17 @@ export default interface Resources {
       "package_stage_limit": "Two package operations are already open. Close an earlier review or wait for its cache to expire, then retry.",
       "package_stage_quota": "Other package operations are using the temporary storage limit. Close their reviews or try again later.",
       "package_stage_unavailable": "This import is no longer available. Check its result before starting again.",
-      "package_transport_unavailable": "Animama could not be reached. Check the local app and retry.",
-      "sceneEmojiItems": "Some Scene Effects use emoji, which Animama no longer provides. Open each in its creator, replace each emoji with a sticker or image or remove it, then export again: {{items, list(style: narrow)}}.",
-      "scene_emoji_item_removed": "This package has Scene Effects that use emoji, which Animama no longer provides, so it can't be imported. Ask whoever exported it to replace each emoji with a sticker or image, then export again.",
-      "unexpected": "Animama could not finish this package operation. Your selection is preserved; retry or review the file again.",
+      "package_transport_unavailable": "Lucia could not be reached. Check the local app and retry.",
+      "sceneEmojiItems": "Some Scene Effects use emoji, which Lucia no longer provides. Open each in its creator, replace each emoji with a sticker or image or remove it, then export again: {{items, list(style: narrow)}}.",
+      "scene_emoji_item_removed": "This package has Scene Effects that use emoji, which Lucia no longer provides, so it can't be imported. Ask whoever exported it to replace each emoji with a sticker or image, then export again.",
+      "unexpected": "Lucia could not finish this package operation. Your selection is preserved; retry or review the file again.",
       "withItems": "{{message}} {{items, list(style: narrow)}}."
     },
     "uploads": {
       "ambiguous_particle_texture_filename": "Particle texture filenames must remain unique when case and Unicode differences are ignored. Rename the colliding textures and update the manifest.",
       "animated_image_unsupported": "Animated PNG/WebP is not supported for still images. Export one static frame and retry.",
       "audioCodecUnsupported": "This audio codec is not supported. Use a supported MP3, WAV, or Ogg codec.",
-      "audioInvalid": "The audio stream is incomplete or outside Animama's playback limits. Re-export a stereo-or-mono MP3, PCM/float WAV, Vorbis Ogg, or Opus Ogg at 8–96 kHz and retry.",
+      "audioInvalid": "The audio stream is incomplete or outside Lucia's playback limits. Re-export a stereo-or-mono MP3, PCM/float WAV, Vorbis Ogg, or Opus Ogg at 8–96 kHz and retry.",
       "audio_unsupported_codec": "This audio codec is not supported. Use {{codecs, list(type: disjunction)}}.",
       "cancelled": "Upload cancelled.",
       "cardinality": "This role needs {{minimum}}–{{maximum}} files; it currently has {{actual}}.",
@@ -3696,19 +3696,19 @@ export default interface Resources {
       "gifUnsupported": "Animated GIF is not supported. Export one still frame as JPEG, PNG, or WebP.",
       "hashingFailed": "File hashing failed.",
       "heicUnsupported": "HEIC/HEIF is not supported yet. Export the image as JPEG, PNG, or WebP.",
-      "imageLimits": "The image cannot be normalized within Animama's size and pixel limits. Resize it, export a standard still JPEG/PNG/WebP, and retry.",
+      "imageLimits": "The image cannot be normalized within Lucia's size and pixel limits. Resize it, export a standard still JPEG/PNG/WebP, and retry.",
       "invalid_glb_header": "This is not a valid binary GLB file. Re-export it from a VRM-compatible tool.",
       "manifest_reference_mismatch": "The particle manifest and texture files do not match. Replace the manifest or the incorrect texture without re-uploading the verified files.",
       "particleManifestInvalid": "The particle manifest uses an unsupported or unsafe Three.quarks shape. Correct the named system, generator, behavior, resource, or budget and export the package again.",
       "particleMissing": "The particle manifest and texture files do not match: add {{missing, list(style: narrow)}}.",
       "particleMissingAndUnexpected": "The particle manifest and texture files do not match: add {{missing, list(style: narrow)}}; remove or rename {{unexpected, list(style: narrow)}}.",
       "particleUnexpected": "The particle manifest and texture files do not match: remove or rename {{unexpected, list(style: narrow)}}.",
-      "poseClipInvalid": "The pose clip does not match Animama's timeline, pose, event, or playback schema. Correct the manifest in the pose editor and export it again.",
-      "unprocessable": "Animama could not process this file for the selected content type. Correct the source and retry, or replace this draft file.",
+      "poseClipInvalid": "The pose clip does not match Lucia's timeline, pose, event, or playback schema. Correct the manifest in the pose editor and export it again.",
+      "unprocessable": "Lucia could not process this file for the selected content type. Correct the source and retry, or replace this draft file.",
       "unsupported_image_format": "This image format is not supported. Export it as JPEG, PNG, or static WebP.",
       "vrmInvalid": "The avatar is not a complete runtime-compatible VRM. Re-export a self-contained GLB VRM with a valid humanoid definition.",
       "vrmaAnimationCount": "VRMA must contain exactly one animation.",
-      "vrmaInvalid": "The VRMA package is not a complete, self-contained animation Animama can play. Re-export one glTF 2 animation with embedded buffers and VRMC_vrm_animation 1.0.",
+      "vrmaInvalid": "The VRMA package is not a complete, self-contained animation Lucia can play. Re-export one glTF 2 animation with embedded buffers and VRMC_vrm_animation 1.0.",
       "vrmaUnrecognized": "This does not look like JSON glTF or binary GLB VRMA. Re-export the animation as a self-contained .vrma file.",
       "vrma_animation_count": "VRMA must contain exactly one animation; this file contains {{animations}}.",
       "vrma_external_resource": "VRMA must be self-contained. Embed its buffers and remove external URLs before retrying."
@@ -3846,8 +3846,8 @@ export default interface Resources {
       },
       "avatarSettings": {
         "description": "Settings for {{name}}. They apply wherever this Avatar is used.",
-        "diagnostics": "See what Animama found in this Avatar, and copy a report for support.",
-        "diagnosticsOnly": "See what Animama found in {{name}}.",
+        "diagnostics": "See what Lucia found in this Avatar, and copy a report for support.",
+        "diagnosticsOnly": "See what Lucia found in {{name}}.",
         "model": {
           "cancel": "Cancel",
           "changed": "This Avatar changed since you chose the file. Check the details below and replace again.",
@@ -3857,7 +3857,7 @@ export default interface Resources {
           "description": "Replace this Avatar's VRM with an updated file. Its name and settings stay.",
           "faceParts": "The face part fixes saved for the current file stop applying, and face parts are detected again.",
           "invalid": "This file cannot be used as a VRM.",
-          "keeps": "Each Anima keeps its Gestures, Reactions, Idle and voice. Animama retakes the Avatar's portrait from the new model, unless the portrait was imported.",
+          "keeps": "Each Anima keeps its Gestures, Reactions, Idle and voice. Lucia retakes the Avatar's portrait from the new model, unless the portrait was imported.",
           "label": "Model file",
           "replace": "Replace VRM",
           "replaced": "{{name}} now uses the new model.",
@@ -3967,7 +3967,7 @@ export default interface Resources {
       },
       "back": "Back",
       "countInParentheses": "({{total}})",
-      "description": "Review the content shared through your local Animama application.",
+      "description": "Review the content shared through your local Lucia application.",
       "export": {
         "button": "Export",
         "categories": "Content categories",
@@ -4010,8 +4010,8 @@ export default interface Resources {
         "animaNote": "Creates a fresh companion with the reviewed content and configuration.",
         "animaUnavailable": "Importing an Anima package is unavailable here. Import content or export an existing Anima instead.",
         "avatarSettingsNotStored": "This app does not keep Avatar wind and material settings, so {{names}} will use Automatic.",
-        "avatarsNotLoadable_one": "{{names}} will be imported, but this version of Animama cannot show it yet: its model uses mesh compression the app cannot decode. Avatar Diagnostics names what it needs.",
-        "avatarsNotLoadable_other": "{{names}} will be imported, but this version of Animama cannot show them yet: their models use mesh compression the app cannot decode. Avatar Diagnostics names what they need.",
+        "avatarsNotLoadable_one": "{{names}} will be imported, but this version of Lucia cannot show it yet: its model uses mesh compression the app cannot decode. Avatar Diagnostics names what it needs.",
+        "avatarsNotLoadable_other": "{{names}} will be imported, but this version of Lucia cannot show them yet: their models use mesh compression the app cannot decode. Avatar Diagnostics names what they need.",
         "beingProcessed": "This import is being processed. Check its result before continuing.",
         "button": "Import",
         "changeFile": "Change file",
@@ -4104,8 +4104,8 @@ export default interface Resources {
         "voice_other": "Voices"
       },
       "nonPortable": {
-        "exporting": "This content comes with Animama for use here only. The person importing this package uses their own copy if they have one.",
-        "importing": "This content comes with Animama and was left out of the package. Where this app has its own copy, it is used instead.",
+        "exporting": "This content comes with Lucia for use here only. The person importing this package uses their own copy if they have one.",
+        "importing": "This content comes with Lucia and was left out of the package. Where this app has its own copy, it is used instead.",
         "rebound": "Uses this app's copy",
         "title_one": "Not included in the file ({{count}})",
         "title_other": "Not included in the file ({{count}})",
@@ -4620,19 +4620,19 @@ export default interface Resources {
     },
     "chatgptPlan": {
       "background": {
-        "description": "Animama turns episode notes into memories by itself. With this on, that work counts toward your plan's usage.",
+        "description": "Lucia turns episode notes into memories by itself. With this on, that work counts toward your plan's usage.",
         "label": "Let automatic memory updates use my plan"
       },
       "beginFailed": "Couldn't start the sign-in. Try again.",
       "confirmation": {
         "background": "Also let automatic memory updates use my plan",
         "backgroundHint": "You can change this later in App Settings → Models.",
-        "description": "Eligible AI requests in Animama now use your ChatGPT plan: chats with plan models, chat titles and summaries, and memory updates you start. Review and limit this usage in ChatGPT's settings.",
+        "description": "Eligible AI requests in Lucia now use your ChatGPT plan: chats with plan models, chat titles and summaries, and memory updates you start. Review and limit this usage in ChatGPT's settings.",
         "gotIt": "Got it",
         "title": "You're using your ChatGPT plan"
       },
       "continue": "Continue with ChatGPT",
-      "description": "Complete eligible AI requests in Animama with the usage included in your ChatGPT plan, without an API key. Animama charges nothing for it.",
+      "description": "Complete eligible AI requests in Lucia with the usage included in your ChatGPT plan, without an API key. Lucia charges nothing for it.",
       "enablePlanUse": "Enable plan use",
       "failure": {
         "declined": "Sign-in was cancelled at OpenAI. You can try again, or use another model connection.",
@@ -4659,14 +4659,14 @@ export default interface Resources {
       "signInRequired": "OpenAI ended this session. Sign in again to keep using your plan.",
       "signOut": "Sign out",
       "signOutFailed": "Couldn't sign out. Try again.",
-      "signOutUnconfirmed": "You're signed out in Animama, but OpenAI didn't confirm that the session ended. You can disconnect Animama in ChatGPT's settings.",
+      "signOutUnconfirmed": "You're signed out in Lucia, but OpenAI didn't confirm that the session ended. You can disconnect Lucia in ChatGPT's settings.",
       "signedIn": "Signed in",
       "signedInAs": "Signed in as {{email}}",
       "signedOut": "Signed out of ChatGPT",
       "title": "Use your ChatGPT plan",
       "unavailable": {
-        "remoteOrigin": "Sign in from a browser on the computer running Animama: OpenAI can only send you back to that computer.",
-        "secureStorage": "Secure storage isn't available, so Animama can't keep a ChatGPT sign-in. Restart Animama and try again."
+        "remoteOrigin": "Sign in from a browser on the computer running Lucia: OpenAI can only send you back to that computer.",
+        "secureStorage": "Secure storage isn't available, so Lucia can't keep a ChatGPT sign-in. Restart Lucia and try again."
       },
       "waiting": "Finish signing in in your browser. This page continues by itself."
     },
@@ -4834,7 +4834,7 @@ export default interface Resources {
       "unavailableWaiting": "The chosen model is unavailable, so this waits until it is available again."
     },
     "downloadsEnded": {
-      "note": "Animama no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads."
+      "note": "Lucia no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads."
     },
     "embeddings": {
       "current": "Stored files and archives are embedded with this model.",
@@ -6166,7 +6166,7 @@ export default interface Resources {
       "notProfessional": "Animas are AI and are not a substitute for professional help."
     },
     "protocol": {
-      "back": "Back to Animama",
+      "back": "Back to Lucia",
       "title": "Safety and crisis protocol"
     }
   },
@@ -6181,7 +6181,7 @@ export default interface Resources {
         "label": "Diagnostics"
       },
       "logs": {
-        "description": "Open the folder with Animama's logs for troubleshooting.",
+        "description": "Open the folder with Lucia's logs for troubleshooting.",
         "label": "Logs",
         "open": "Open logs folder",
         "openFailed": "The logs folder could not be opened."
@@ -6291,7 +6291,7 @@ export default interface Resources {
           "open": "Change Avatar"
         },
         "avatar_diagnostics": {
-          "description": "See what Animama found in this Anima's Avatar, and copy a report for support.",
+          "description": "See what Lucia found in this Anima's Avatar, and copy a report for support.",
           "label": "Avatar diagnostics",
           "open": "Open diagnostics"
         },
@@ -6480,7 +6480,7 @@ export default interface Resources {
     },
     "groups": {
       "animaDefaults": "Defaults for Animas",
-      "animama": "Animama",
+      "animama": "Lucia",
       "appData": "App data",
       "audio": "Audio",
       "avatarControls": "Avatar controls",
@@ -6504,10 +6504,10 @@ export default interface Resources {
     },
     "launchAtLogin": {
       "blocked": {
-        "macos": "Animama will not open at login until you allow it in System Settings → General → Login Items & Extensions.",
-        "windows": "Animama will not open at login until you turn it on in Settings → Apps → Startup."
+        "macos": "Lucia will not open at login until you allow it in System Settings → General → Login Items & Extensions.",
+        "windows": "Lucia will not open at login until you turn it on in Settings → Apps → Startup."
       },
-      "description": "Open Animama automatically when you log in to your computer.",
+      "description": "Open Lucia automatically when you log in to your computer.",
       "label": "Launch at login",
       "updateFailed": "Could not change Launch at login."
     },
@@ -6526,7 +6526,7 @@ export default interface Resources {
         "count": "{{length}}/{{max}}",
         "fieldLabel": "Display Name",
         "label": "Display name",
-        "loadFailed": "Animama could not load the local profile.",
+        "loadFailed": "Lucia could not load the local profile.",
         "loading": "Loading display name…",
         "placeholder": "Your name",
         "required": "Enter a display name between 1 and {{max}} characters.",
@@ -6610,12 +6610,12 @@ export default interface Resources {
         "restart": "Restart to install",
         "retryDownload": "Retry download"
       },
-      "controlsUnavailable": "Update controls are temporarily unavailable. Reopen Settings or restart Animama.",
+      "controlsUnavailable": "Update controls are temporarily unavailable. Reopen Settings or restart Lucia.",
       "failures": {
         "generic": "The update could not finish. Your current app and data are preserved. Check your connection and retry.",
         "pack_in_use": "Finish active document jobs and close content previews before retrying.",
         "update_changed_check_again": "The release changed since you checked. Check again before downloading.",
-        "update_install_timeout": "The installer did not finish in time. Quit and reopen Animama; do not reset your data.",
+        "update_install_timeout": "The installer did not finish in time. Quit and reopen Lucia; do not reset your data.",
         "update_insufficient_disk": "Free more disk space, then retry. Your current app and data are unchanged.",
         "update_pack_operation_active": "Wait for the feature pack change to finish, then retry.",
         "update_pack_references_blocked": "This update cannot keep your referenced Expanded Included content. Install a compatible pack or remove those references before retrying."
@@ -6629,11 +6629,11 @@ export default interface Resources {
         "downloaded": "Update downloaded. Restart when you’re ready.",
         "downloading": "Downloading the approved update…",
         "idle": "Checks run after startup. Downloads and restarts always need your approval.",
-        "restarting": "Finishing work and restarting Animama…",
+        "restarting": "Finishing work and restarting Lucia…",
         "up_to_date": "You’re up to date."
       },
       "title": "Desktop updates",
-      "versionTitle": "Animama {{version}}"
+      "versionTitle": "Lucia {{version}}"
     },
     "voice": {
       "capabilitiesFailed": "Could not check speech capabilities. Reopen Settings to retry.",
@@ -6694,11 +6694,11 @@ export default interface Resources {
     "ageConfirmation": {
       "agreement": "By continuing, you agree to the <terms>Terms of Service</terms> and confirm that you have read the <privacy>Privacy Notice</privacy>.",
       "backToSetup": "Back to setup",
-      "betaNotice": "Animama on the web is in beta. The desktop app gives the best experience.",
+      "betaNotice": "Lucia on the web is in beta. The desktop app gives the best experience.",
       "confirm": "I am 18 or older",
       "confirmAndAgree": "I am 18 or older and agree",
       "decline": "I'm under 18",
-      "declined": "Animama is only for adults 18 and older. You can't continue to chat.",
+      "declined": "Lucia is only for adults 18 and older. You can't continue to chat.",
       "errors": {
         "capabilitiesFailed": "AI settings could not be checked. Please try again.",
         "confirmFailed": "Your confirmation could not be saved. Please try again.",
@@ -6707,7 +6707,7 @@ export default interface Resources {
       },
       "goBack": "Go back",
       "heading": "Before you start",
-      "notice": "Animama is for adults 18 and older. Animas are AI companions, not people.",
+      "notice": "Lucia is for adults 18 and older. Animas are AI companions, not people.",
       "opening": "Opening…",
       "retry": "Retry",
       "safetyLink": "Safety and crisis protocol",
@@ -6840,7 +6840,7 @@ export default interface Resources {
         "label": "Display name",
         "placeholder": "Your name"
       },
-      "heading": "What should Animama call you?"
+      "heading": "What should Lucia call you?"
     }
   },
   "sidebar": {

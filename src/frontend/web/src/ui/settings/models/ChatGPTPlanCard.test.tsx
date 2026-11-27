@@ -181,7 +181,7 @@ describe("ChatGPTPlanCard", () => {
     await render(<ChatGPTPlanCard />);
 
     expect(document.body.textContent).toContain(
-      "Sign in from a browser on the computer running Animama",
+      "Sign in from a browser on the computer running Lucia",
     );
     expect(document.body.textContent).not.toContain("Continue with ChatGPT");
   });

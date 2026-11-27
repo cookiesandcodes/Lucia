@@ -113,7 +113,7 @@ export function MainShell({
       <main className="min-h-0 flex-1 overflow-hidden">
         <div
           ref={handleCanvasWrapperRef}
-          className="bg-background relative h-full w-full overflow-hidden"
+          className="lucia-stage bg-background relative h-full w-full overflow-hidden"
         >
           <AvatarSceneHost
             backgroundMode={backgroundMode}

@@ -9,7 +9,7 @@
       "label": "診断"
     },
     "logs": {
-      "description": "トラブルシューティング用に Animama のログフォルダーを開きます。",
+      "description": "トラブルシューティング用に Lucia のログフォルダーを開きます。",
       "label": "ログ",
       "open": "ログフォルダーを開く",
       "openFailed": "ログフォルダーを開けませんでした。"
@@ -124,7 +124,7 @@
         "open": "アバターを変更"
       },
       "avatar_diagnostics": {
-        "description": "Animama がこの Anima のアバターで見つけた内容を確認し、サポート用のレポートをコピーできます。",
+        "description": "Lucia がこの Anima のアバターで見つけた内容を確認し、サポート用のレポートをコピーできます。",
         "label": "アバター診断",
         "open": "診断を開く"
       },
@@ -329,7 +329,7 @@
   },
   "groups": {
     "animaDefaults": "Anima のデフォルト",
-    "animama": "Animama",
+    "animama": "Lucia",
     "appData": "アプリのデータ",
     "audio": "オーディオ",
     "avatarControls": "アバターの操作",
@@ -357,10 +357,10 @@
   },
   "launchAtLogin": {
     "label": "ログイン時に起動",
-    "description": "コンピューターにログインしたときに Animama を自動的に開きます。",
+    "description": "コンピューターにログインしたときに Lucia を自動的に開きます。",
     "blocked": {
-      "macos": "システム設定 → 一般 → ログイン項目と機能拡張 で許可するまで、Animama はログイン時に開きません。",
-      "windows": "設定 → アプリ → スタートアップ でオンにするまで、Animama はログイン時に開きません。"
+      "macos": "システム設定 → 一般 → ログイン項目と機能拡張 で許可するまで、Lucia はログイン時に開きません。",
+      "windows": "設定 → アプリ → スタートアップ でオンにするまで、Lucia はログイン時に開きません。"
     },
     "updateFailed": "「ログイン時に起動」を変更できませんでした。"
   },
@@ -379,7 +379,7 @@
       "count": "{{length}}/{{max}}",
       "fieldLabel": "表示名",
       "label": "表示名",
-      "loadFailed": "Animama はローカルのプロフィールを読み込めませんでした。",
+      "loadFailed": "Lucia はローカルのプロフィールを読み込めませんでした。",
       "loading": "表示名を読み込み中…",
       "placeholder": "あなたの名前",
       "required": "1〜{{max}} 文字の表示名を入力してください。",
@@ -461,12 +461,12 @@
       "restart": "再起動してインストール",
       "retryDownload": "ダウンロードを再試行"
     },
-    "controlsUnavailable": "アップデートの操作は一時的に利用できません。設定を開き直すか、Animama を再起動してください。",
+    "controlsUnavailable": "アップデートの操作は一時的に利用できません。設定を開き直すか、Lucia を再起動してください。",
     "failures": {
       "generic": "アップデートを完了できませんでした。現在のアプリとデータは保持されています。接続を確認して再試行してください。",
       "pack_in_use": "実行中のドキュメント処理を完了し、コンテンツのプレビューを閉じてから再試行してください。",
       "update_changed_check_again": "確認後にリリースが変更されました。ダウンロードする前にもう一度確認してください。",
-      "update_install_timeout": "インストーラーが時間内に完了しませんでした。Animama を終了して開き直してください。データはリセットしないでください。",
+      "update_install_timeout": "インストーラーが時間内に完了しませんでした。Lucia を終了して開き直してください。データはリセットしないでください。",
       "update_insufficient_disk": "ディスクの空き容量を増やしてから再試行してください。現在のアプリとデータは変更されていません。",
       "update_pack_operation_active": "機能パックの変更が完了するまで待ってから再試行してください。",
       "update_pack_references_blocked": "このアップデートでは、参照中の拡張同梱コンテンツを維持できません。互換性のあるパックをインストールするか、それらの参照を外してから再試行してください。"
@@ -480,11 +480,11 @@
       "downloaded": "アップデートをダウンロードしました。準備ができたら再起動してください。",
       "downloading": "承認されたアップデートをダウンロード中…",
       "idle": "確認は起動後に行われます。ダウンロードと再起動には常にあなたの承認が必要です。",
-      "restarting": "処理を終えて Animama を再起動しています…",
+      "restarting": "処理を終えて Lucia を再起動しています…",
       "up_to_date": "最新の状態です。"
     },
     "title": "デスクトップのアップデート",
-    "versionTitle": "Animama {{version}}"
+    "versionTitle": "Lucia {{version}}"
   },
   "voice": {
     "capabilitiesFailed": "音声機能を確認できませんでした。設定を開き直して再試行してください。",

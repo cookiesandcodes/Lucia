@@ -240,7 +240,7 @@ describe("toContentSaveApiError", () => {
     expect(
       toContentSaveApiError(new TypeError("Failed to fetch")).message,
     ).toBe(
-      "Animama could not be reached. Check that the local stack is running, then retry. Your draft is preserved.",
+      "Lucia could not be reached. Check that the local stack is running, then retry. Your draft is preserved.",
     );
   });
 
@@ -251,14 +251,14 @@ describe("toContentSaveApiError", () => {
     );
 
     expect(error.message).toBe(
-      "Animama encountered an unexpected error while saving. Your draft is preserved; retry or check the backend logs.",
+      "Lucia encountered an unexpected error while saving. Your draft is preserved; retry or check the backend logs.",
     );
     expect(error.code).toBe("new_backend_failure");
   });
 
   it("uses the same draft-safe fallback for an unknown thrown value", () => {
     expect(toContentSaveApiError({ unexpected: true }).message).toBe(
-      "Animama encountered an unexpected error while saving. Your draft is preserved; retry or check the backend logs.",
+      "Lucia encountered an unexpected error while saving. Your draft is preserved; retry or check the backend logs.",
     );
   });
 

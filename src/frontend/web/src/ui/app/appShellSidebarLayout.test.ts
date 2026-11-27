@@ -25,7 +25,7 @@ describe("resolveAppShellSidebarLayout", () => {
         sidebarOpen: false,
       }),
     ).toEqual({
-      "--app-shell-sidebar-inset": "56px",
+      "--app-shell-sidebar-inset": "88px",
       marginLeft: "0px",
       width: "calc(100% - 0px)",
     });
@@ -50,9 +50,9 @@ describe("resolveAppShellSidebarLayout", () => {
         sidebarOpen: false,
       }),
     ).toEqual({
-      "--app-shell-sidebar-inset": "56px",
-      marginLeft: "56px",
-      width: "calc(100% - 56px)",
+      "--app-shell-sidebar-inset": "88px",
+      marginLeft: "88px",
+      width: "calc(100% - 88px)",
     });
   });
 

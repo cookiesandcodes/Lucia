@@ -23,7 +23,7 @@
     "nested_descriptor": "Content entries cannot be nested inside one another.",
     "pocket_clone_file_size": "Voice clone files must be nonempty and at most 25 MiB.",
     "provenance_missing": "This Included entry has no license record.",
-    "scene_emoji_item_removed": "This Scene Effect has an emoji item, which Animama no longer provides; it plays without it. Open it in its creator to replace the item with a sticker or image, or remove it.",
+    "scene_emoji_item_removed": "This Scene Effect has an emoji item, which Lucia no longer provides; it plays without it. Open it in its creator to replace the item with a sticker or image, or remove it.",
     "special_file_rejected": "Only ordinary files and folders are scanned.",
     "svg_size_limit": "SVG images must be at most 32 MiB.",
     "symlink_rejected": "Symbolic links are not scanned.",

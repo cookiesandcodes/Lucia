@@ -141,7 +141,7 @@
     "avatarSettings": {
       "title": "虚拟形象设置",
       "description": "{{name}} 的设置。适用于使用此虚拟形象的所有地方。",
-      "diagnosticsOnly": "查看 Animama 在 {{name}} 中发现的内容。",
+      "diagnosticsOnly": "查看 Lucia 在 {{name}} 中发现的内容。",
       "model": {
         "label": "模型文件",
         "description": "用更新后的文件替换此虚拟形象的 VRM。名称和设置保持不变。",
@@ -153,7 +153,7 @@
         "unused": "还没有 Anima 使用此虚拟形象。",
         "unreadable": "无法读取此虚拟形象的详细信息。请关闭并重新打开其设置后再试。",
         "usersUnknown": "使用此虚拟形象的每个 Anima 都会在下次加载聊天时切换到新模型。",
-        "keeps": "每个 Anima 的动作、反应、待机和语音保持不变。除非肖像是导入的，否则 Animama 会从新模型重新拍摄虚拟形象的肖像。",
+        "keeps": "每个 Anima 的动作、反应、待机和语音保持不变。除非肖像是导入的，否则 Lucia 会从新模型重新拍摄虚拟形象的肖像。",
         "faceParts": "为当前文件保存的脸部部件修正将不再生效，脸部部件会重新检测。",
         "cancel": "取消",
         "confirm": "替换",
@@ -161,7 +161,7 @@
         "changed": "选择文件后此虚拟形象已更改。请查看下方内容，然后再次替换。",
         "replaced": "{{name}} 现在使用新模型。"
       },
-      "diagnostics": "查看 Animama 在此虚拟形象中发现的内容，并复制报告以便寻求支持。"
+      "diagnostics": "查看 Lucia 在此虚拟形象中发现的内容，并复制报告以便寻求支持。"
     }
   },
   "page": {
@@ -235,7 +235,7 @@
     },
     "back": "返回",
     "countInParentheses": "({{total}})",
-    "description": "查看通过本地 Animama 应用分享的内容。",
+    "description": "查看通过本地 Lucia 应用分享的内容。",
     "export": {
       "button": "导出",
       "categories": "内容类别",
@@ -339,7 +339,7 @@
       "uploadProgress": "{{received}} / {{total}}",
       "viewInLibrary": "在资源库中查看",
       "avatarSettingsNotStored": "此应用不保存虚拟形象的风与材质设置，因此 {{names}} 将使用自动。",
-      "avatarsNotLoadable_other": "{{names}} 将被导入，但此版本的 Animama 暂时无法显示：其模型使用了应用无法解码的网格压缩。虚拟形象诊断会列出所需的内容。"
+      "avatarsNotLoadable_other": "{{names}} 将被导入，但此版本的 Lucia 暂时无法显示：其模型使用了应用无法解码的网格压缩。虚拟形象诊断会列出所需的内容。"
     },
     "kinds": {
       "avatar_other": "虚拟形象",
@@ -355,8 +355,8 @@
       "voice_other": "语音"
     },
     "nonPortable": {
-      "exporting": "此内容随 Animama 提供，仅限在此使用。导入此包的人如有自己的副本，将使用其副本。",
-      "importing": "此内容随 Animama 提供，因此未包含在包中。如果此应用有自己的副本，则会改用该副本。",
+      "exporting": "此内容随 Lucia 提供，仅限在此使用。导入此包的人如有自己的副本，将使用其副本。",
+      "importing": "此内容随 Lucia 提供，因此未包含在包中。如果此应用有自己的副本，则会改用该副本。",
       "rebound": "使用此应用的副本",
       "title_other": "未包含在文件中（{{count}}）",
       "unavailable": "此处不可用"

@@ -15,19 +15,19 @@
   },
   "chatgptPlan": {
     "background": {
-      "description": "Animama는 에피소드 메모를 스스로 기억으로 정리합니다. 켜면 이 작업도 플랜 사용량에 포함됩니다.",
+      "description": "Lucia는 에피소드 메모를 스스로 기억으로 정리합니다. 켜면 이 작업도 플랜 사용량에 포함됩니다.",
       "label": "자동 기억 업데이트에도 플랜 사용"
     },
     "beginFailed": "로그인을 시작하지 못했습니다. 다시 시도하세요.",
     "confirmation": {
       "background": "자동 기억 업데이트에도 플랜 사용",
       "backgroundHint": "나중에 앱 설정 → 모델에서 바꿀 수 있습니다.",
-      "description": "이제 Animama의 해당 AI 요청에 ChatGPT 플랜이 사용됩니다. 플랜 모델과의 채팅, 채팅 제목과 요약, 직접 시작한 기억 업데이트가 해당됩니다. 이 사용량은 ChatGPT 설정에서 확인하고 제한할 수 있습니다.",
+      "description": "이제 Lucia의 해당 AI 요청에 ChatGPT 플랜이 사용됩니다. 플랜 모델과의 채팅, 채팅 제목과 요약, 직접 시작한 기억 업데이트가 해당됩니다. 이 사용량은 ChatGPT 설정에서 확인하고 제한할 수 있습니다.",
       "gotIt": "확인",
       "title": "ChatGPT 플랜을 사용하고 있습니다"
     },
     "continue": "ChatGPT로 계속하기",
-    "description": "API 키 없이 ChatGPT 플랜에 포함된 사용량으로 Animama의 해당 AI 요청을 처리합니다. Animama에서는 요금이 부과되지 않습니다.",
+    "description": "API 키 없이 ChatGPT 플랜에 포함된 사용량으로 Lucia의 해당 AI 요청을 처리합니다. Lucia에서는 요금이 부과되지 않습니다.",
     "enablePlanUse": "플랜 사용 켜기",
     "failure": {
       "declined": "OpenAI에서 로그인이 취소되었습니다. 다시 시도하거나 다른 모델 연결을 사용할 수 있습니다.",
@@ -54,14 +54,14 @@
     "signInRequired": "OpenAI가 이 세션을 종료했습니다. 플랜을 계속 사용하려면 다시 로그인하세요.",
     "signOut": "로그아웃",
     "signOutFailed": "로그아웃하지 못했습니다. 다시 시도하세요.",
-    "signOutUnconfirmed": "Animama에서는 로그아웃되었지만 OpenAI가 세션 종료를 확인하지 않았습니다. ChatGPT 설정에서 Animama 연결을 해제할 수 있습니다.",
+    "signOutUnconfirmed": "Lucia에서는 로그아웃되었지만 OpenAI가 세션 종료를 확인하지 않았습니다. ChatGPT 설정에서 Lucia 연결을 해제할 수 있습니다.",
     "signedIn": "로그인됨",
     "signedInAs": "{{email}}(으)로 로그인됨",
     "signedOut": "ChatGPT에서 로그아웃했습니다",
     "title": "ChatGPT 플랜 사용",
     "unavailable": {
-      "remoteOrigin": "Animama를 실행 중인 컴퓨터의 브라우저에서 로그인하세요. OpenAI는 그 컴퓨터로만 돌아올 수 있습니다.",
-      "secureStorage": "보안 저장소를 사용할 수 없어 Animama가 ChatGPT 로그인을 유지할 수 없습니다. Animama를 다시 시작한 뒤 다시 시도하세요."
+      "remoteOrigin": "Lucia를 실행 중인 컴퓨터의 브라우저에서 로그인하세요. OpenAI는 그 컴퓨터로만 돌아올 수 있습니다.",
+      "secureStorage": "보안 저장소를 사용할 수 없어 Lucia가 ChatGPT 로그인을 유지할 수 없습니다. Lucia를 다시 시작한 뒤 다시 시도하세요."
     },
     "waiting": "브라우저에서 로그인을 마치세요. 이 페이지는 자동으로 계속됩니다."
   },
@@ -433,6 +433,6 @@
     }
   },
   "downloadsEnded": {
-    "note": "Animama는 더 이상 모델 다운로드를 제공하지 않습니다. 이미 다운로드한 항목은 계속 작동하며, 채팅, 아바타, 기본 제공 음성에는 다운로드가 필요하지 않습니다."
+    "note": "Lucia는 더 이상 모델 다운로드를 제공하지 않습니다. 이미 다운로드한 항목은 계속 작동하며, 채팅, 아바타, 기본 제공 음성에는 다운로드가 필요하지 않습니다."
   }
 }

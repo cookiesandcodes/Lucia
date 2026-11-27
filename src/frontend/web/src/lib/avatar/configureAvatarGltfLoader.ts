@@ -59,7 +59,7 @@ export function prepareAvatarFile(parser: GLTFParser): Promise<void> {
       const unloadable = unloadableGltfExtensions(json);
       if (unloadable.length > 0)
         throw new Error(
-          `The file requires glTF extensions Animama cannot load: ${unloadable.join(", ")}`,
+          `The file requires glTF extensions Lucia cannot load: ${unloadable.join(", ")}`,
         );
       if (mentions(json, "EXT_meshopt_compression"))
         parser.options.meshoptDecoder = await loadMeshoptDecoder();

@@ -72,9 +72,9 @@
       "typeInvalid": "Choose one PNG, JPEG, or WebP image."
     },
     "import": {
-      "description": "Paste an Animama Avatar Effect editor document. Image bytes must be reselected.",
+      "description": "Paste an Lucia Avatar Effect editor document. Image bytes must be reselected.",
       "earlierFormat": "This document uses the earlier Avatar Effect editor format, which this creator no longer opens. Open the saved effect from the Library instead.",
-      "notDocument": "This is not an Animama Avatar Effect editor document.",
+      "notDocument": "This is not an Lucia Avatar Effect editor document.",
       "reselectImages": "Reselect the imported document's images before saving.",
       "title": "Import Avatar Effect JSON"
     },
@@ -690,15 +690,15 @@
       "unreadable": "The image is not a readable PNG, JPEG or WebP file."
     },
     "import": {
-      "description": "Paste an Animama Scene Effect editor document. Private image bytes must be reselected.",
-      "notDocument": "This is not an Animama Scene Effect editor document.",
+      "description": "Paste an Lucia Scene Effect editor document. Private image bytes must be reselected.",
+      "notDocument": "This is not an Lucia Scene Effect editor document.",
       "reselectImages": "Reselect the imported document's private images before saving.",
       "title": "Import Scene Effect JSON",
       "unsupportedSchema": "The Scene Effect editor schema is unsupported."
     },
     "items": {
       "addImage": "Add private image",
-      "emojiRemoved": "Animama no longer provides emoji items. Replace each with a sticker or image, or remove it, before saving.",
+      "emojiRemoved": "Lucia no longer provides emoji items. Replace each with a sticker or image, or remove it, before saving.",
       "empty": "Add a sticker or private image.",
       "missingEmoji": "Missing emoji",
       "moveDown": "Move {{name}} down",
@@ -844,8 +844,8 @@
       "gradientStopColor": "Choose a six-digit hex gradient stop color.",
       "imagesTooLarge": "Private Scene images must total {{size}} or less.",
       "imageType": "{{file}} is not PNG, JPEG, WebP, or SVG.",
-      "legacyEmoji": "{{label}} is an emoji, which Animama no longer provides. Replace it with a sticker or image, or remove it.",
-      "legacyEmojiUnnamed": "This item is an emoji, which Animama no longer provides. Replace it with a sticker or image, or remove it.",
+      "legacyEmoji": "{{label}} is an emoji, which Lucia no longer provides. Replace it with a sticker or image, or remove it.",
+      "legacyEmojiUnnamed": "This item is an emoji, which Lucia no longer provides. Replace it with a sticker or image, or remove it.",
       "lineColor": "Choose a six-digit hex line color.",
       "manualTarget": "The manual target must stay within the normalized viewport.",
       "minAboveMax": "{{setting}}: the minimum cannot exceed the maximum.",

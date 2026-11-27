@@ -7,6 +7,8 @@ release is available yet.
 
 Start here:
 
+- `ui-preview.md`: navigate the real UI with temporary sample data and no backend.
+
 - `architecture/overview.md`: source map, route/provider flow, data flow, and
   commands.
 - `architecture/routing.md`: TanStack Router route ownership and conventions.

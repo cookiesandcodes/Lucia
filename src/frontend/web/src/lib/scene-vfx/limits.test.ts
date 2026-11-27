@@ -57,7 +57,7 @@ describe("sceneDefinitionLimitIssues", () => {
       "scatters.1.items.0",
     ]);
     expect(issues[0].message).toBe(
-      "Sparkles is an emoji, which Animama no longer provides. Replace it with a sticker or image, or remove it.",
+      "Sparkles is an emoji, which Lucia no longer provides. Replace it with a sticker or image, or remove it.",
     );
   });
 });

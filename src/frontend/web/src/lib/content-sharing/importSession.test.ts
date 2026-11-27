@@ -120,7 +120,7 @@ describe("reviewed package import", () => {
     await session.upload(new File([new Uint8Array(10)], "unrelated.zip"));
     expect(api.review).toHaveBeenCalledOnce();
     expect(session.getSnapshot().review).toBeNull();
-    expect(session.getSnapshot().error).toContain("supported Animama package");
+    expect(session.getSnapshot().error).toContain("supported Lucia package");
     await session.commit();
     expect(api.commit).not.toHaveBeenCalled();
   });

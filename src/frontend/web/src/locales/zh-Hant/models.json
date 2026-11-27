@@ -15,19 +15,19 @@
   },
   "chatgptPlan": {
     "background": {
-      "description": "Animama 會自動把經歷筆記整理成記憶。開啟後，這項工作也會計入你的方案用量。",
+      "description": "Lucia 會自動把經歷筆記整理成記憶。開啟後，這項工作也會計入你的方案用量。",
       "label": "也讓自動記憶更新使用我的方案"
     },
     "beginFailed": "無法開始登入。請再試一次。",
     "confirmation": {
       "background": "也讓自動記憶更新使用我的方案",
       "backgroundHint": "之後可以在「應用程式設定 → 模型」中變更。",
-      "description": "Animama 中符合條件的 AI 請求現在會使用你的 ChatGPT 方案：與方案模型的聊天、聊天標題與摘要，以及你啟動的記憶更新。你可以在 ChatGPT 設定中查看並限制這些用量。",
+      "description": "Lucia 中符合條件的 AI 請求現在會使用你的 ChatGPT 方案：與方案模型的聊天、聊天標題與摘要，以及你啟動的記憶更新。你可以在 ChatGPT 設定中查看並限制這些用量。",
       "gotIt": "知道了",
       "title": "你正在使用 ChatGPT 方案"
     },
     "continue": "使用 ChatGPT 繼續",
-    "description": "不需 API 金鑰，用你的 ChatGPT 方案所含用量完成 Animama 中符合條件的 AI 請求。Animama 不會為此收費。",
+    "description": "不需 API 金鑰，用你的 ChatGPT 方案所含用量完成 Lucia 中符合條件的 AI 請求。Lucia 不會為此收費。",
     "enablePlanUse": "啟用方案使用",
     "failure": {
       "declined": "已在 OpenAI 取消登入。你可以再試一次，或使用其他模型連線。",
@@ -54,14 +54,14 @@
     "signInRequired": "OpenAI 已結束此工作階段。請重新登入以繼續使用你的方案。",
     "signOut": "登出",
     "signOutFailed": "無法登出。請再試一次。",
-    "signOutUnconfirmed": "你已在 Animama 中登出，但 OpenAI 未確認工作階段已結束。你可以在 ChatGPT 設定中中斷 Animama 的連線。",
+    "signOutUnconfirmed": "你已在 Lucia 中登出，但 OpenAI 未確認工作階段已結束。你可以在 ChatGPT 設定中中斷 Lucia 的連線。",
     "signedIn": "已登入",
     "signedInAs": "已以 {{email}} 登入",
     "signedOut": "已登出 ChatGPT",
     "title": "使用你的 ChatGPT 方案",
     "unavailable": {
-      "remoteOrigin": "請在執行 Animama 的電腦上用瀏覽器登入：OpenAI 只能把你送回那台電腦。",
-      "secureStorage": "無法使用安全儲存空間，Animama 無法保留 ChatGPT 登入。請重新啟動 Animama 後再試一次。"
+      "remoteOrigin": "請在執行 Lucia 的電腦上用瀏覽器登入：OpenAI 只能把你送回那台電腦。",
+      "secureStorage": "無法使用安全儲存空間，Lucia 無法保留 ChatGPT 登入。請重新啟動 Lucia 後再試一次。"
     },
     "waiting": "請在瀏覽器中完成登入。此頁面會自動繼續。"
   },
@@ -433,6 +433,6 @@
     }
   },
   "downloadsEnded": {
-    "note": "Animama 已不再提供模型下載。已下載的內容仍可繼續使用；聊天、虛擬形象和內建語音無需下載。"
+    "note": "Lucia 已不再提供模型下載。已下載的內容仍可繼續使用；聊天、虛擬形象和內建語音無需下載。"
   }
 }

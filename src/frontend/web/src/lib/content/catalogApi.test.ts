@@ -100,7 +100,7 @@ describe("saveCatalogItem error boundary", () => {
         name: "ContentSaveApiError",
         status: null,
         message:
-          "Animama could not be reached. Check that the local stack is running, then retry. Your draft is preserved.",
+          "Lucia could not be reached. Check that the local stack is running, then retry. Your draft is preserved.",
       }),
     );
   });

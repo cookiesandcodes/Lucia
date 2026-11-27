@@ -20,11 +20,11 @@
       "tryRecovery": "복구 시도"
     },
     "ineligible": {
-      "description": "이 계정은 호스팅 Animama를 사용할 수 없습니다. 계정 접근 권한을 확인하거나 운영자에게 문의하세요.",
+      "description": "이 계정은 호스팅 Lucia를 사용할 수 없습니다. 계정 접근 권한을 확인하거나 운영자에게 문의하세요.",
       "title": "계정에 접근할 수 없습니다"
     },
     "loading": {
-      "title": "Animama 준비 중…"
+      "title": "Lucia 준비 중…"
     },
     "messages": {
       "accountSetupFinishing": "계정 설정을 마무리하는 중…",
@@ -37,7 +37,7 @@
       "updateRequired": "이 호스팅 런타임을 사용하려면 앱 업데이트가 필요합니다."
     },
     "recovery": {
-      "description": "Animama가 계정 준비를 완료하지 못했습니다. 계속하려면 복구를 시도하세요.",
+      "description": "Lucia가 계정 준비를 완료하지 못했습니다. 계속하려면 복구를 시도하세요.",
       "title": "계정 복구가 필요합니다"
     },
     "restricted": {
@@ -46,21 +46,21 @@
     },
     "signInRequired": {
       "description": "로그인하면 Anima, 채팅, 라이브러리를 사용할 수 있습니다.",
-      "title": "Animama에 로그인"
+      "title": "Lucia에 로그인"
     },
     "signOutIncomplete": {
-      "description": "Animama가 이 화면을 닫았지만 계정이 아직 로그인된 상태일 수 있습니다. 다시 시도해 로그아웃을 완료하세요.",
+      "description": "Lucia가 이 화면을 닫았지만 계정이 아직 로그인된 상태일 수 있습니다. 다시 시도해 로그아웃을 완료하세요.",
       "title": "로그아웃이 완료되지 않았습니다"
     },
     "unavailable": {
-      "description": "Animama가 런타임에 연결하지 못했습니다. 다시 시도하세요.",
+      "description": "Lucia가 런타임에 연결하지 못했습니다. 다시 시도하세요.",
       "localTitle": "로컬 런타임을 사용할 수 없음",
       "title": "런타임을 사용할 수 없음"
     }
   },
   "animas": {
     "creationUnavailable": {
-      "description": "이 Animama 런타임에서는 새 Anima를 만들 수 없습니다.",
+      "description": "이 Lucia 런타임에서는 새 Anima를 만들 수 없습니다.",
       "title": "Anima를 만들 수 없습니다"
     },
     "resolving": {
@@ -73,7 +73,7 @@
     }
   },
   "connection": {
-    "requestNotSent": "Animama에 다시 연결하는 중입니다. 이 요청은 전송되지 않았습니다."
+    "requestNotSent": "Lucia에 다시 연결하는 중입니다. 이 요청은 전송되지 않았습니다."
   },
   "dictation": {
     "errors": {
@@ -113,13 +113,13 @@
   },
   "launch": {
     "failed": {
-      "description": "Animama가 Anima 또는 저장된 선택을 불러오지 못했습니다. 다시 시도하세요.",
+      "description": "Lucia가 Anima 또는 저장된 선택을 불러오지 못했습니다. 다시 시도하세요.",
       "title": "Anima를 열 수 없습니다"
     },
     "opening": "Anima를 여는 중…"
   },
   "meta": {
-    "description": "Animama, 나의 AI 아바타 컴패니언."
+    "description": "Lucia, 나의 AI 아바타 컴패니언."
   },
   "modelDownloads": {
     "items": {
@@ -133,7 +133,7 @@
     "failed": "{{item}} 다운로드 실패"
   },
   "notFound": {
-    "description": "이 주소에는 Animama 페이지가 없습니다.",
+    "description": "이 주소에는 Lucia 페이지가 없습니다.",
     "eyebrow": "찾을 수 없음",
     "title": "페이지를 찾을 수 없습니다"
   },

@@ -32,11 +32,9 @@ const trialComplete = (download_url?: unknown) =>
 describe("chat failure links", () => {
   it("opens the trial's desktop download in a new tab without an opener", () => {
     const html = renderFailure(trialComplete(download));
-    expect(html).toContain("Your Animama trial is complete.");
-    expect(html).toContain(
-      "Download Animama to keep chatting with your Animas.",
-    );
-    const link = html.match(/<a [^>]*>Download Animama<\/a>/)?.[0] ?? "";
+    expect(html).toContain("Your Lucia trial is complete.");
+    expect(html).toContain("Download Lucia to keep chatting with your Animas.");
+    const link = html.match(/<a [^>]*>Download Lucia<\/a>/)?.[0] ?? "";
     expect(link).toContain(`href="${download}"`);
     expect(link).toContain('target="_blank"');
     expect(link).toContain('rel="noopener noreferrer"');
@@ -46,14 +44,14 @@ describe("chat failure links", () => {
     const html = renderFailure(
       trialComplete("http://animama.example/download"),
     );
-    expect(html).toContain("Your Animama trial is complete.");
+    expect(html).toContain("Your Lucia trial is complete.");
     expect(html).not.toContain("<a ");
   });
 
   it("never renders an unsafe link a host put on a failure", () => {
     const html = renderFailure({
       ...trialComplete(download),
-      link: { label: "Download Animama", href: "javascript:alert(1)" },
+      link: { label: "Download Lucia", href: "javascript:alert(1)" },
     });
     expect(html).not.toContain("<a ");
   });

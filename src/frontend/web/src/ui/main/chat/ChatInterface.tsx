@@ -119,11 +119,11 @@ import type {
 /**
  * The 800px chat column is centred over the full-width scene, beneath the
  * floating sidebar rail from the md breakpoint: its controls end at
- * COLLAPSED_SIDEBAR_CONTROL_INSET (56px), plus a 16px gap. Pad the column's
- * left edge only by the part of that 72px it would otherwise sit under.
+ * COLLAPSED_SIDEBAR_CONTROL_INSET (88px), plus a 16px gap. Pad the column's
+ * left edge only by the part of that 104px it would otherwise sit under.
  */
 const CLEAR_ICON_RAIL =
-  "md:pl-[max(1rem,calc(72px_-_max(0px,(100vw_-_800px)_/_2)))]";
+  "md:pl-[max(1rem,calc(104px_-_max(0px,(100vw_-_800px)_/_2)))]";
 
 type ChatInterfaceProps = {
   className?: string;
@@ -400,6 +400,7 @@ export function ChatInterfaceView({
       ref={panelRef}
       className={cn(
         "pointer-events-auto relative flex h-full w-full flex-col",
+        !quickChatSurface && "pt-20",
         className,
       )}
     >
@@ -537,7 +538,7 @@ export function ChatInterfaceView({
               micWaveformMode={micWaveformMode}
               showMicWaveform={showMicWaveform}
               className={cn(
-                "border-border/70 backdrop-blur-xs",
+                "lucia-chat-input border-border/70 backdrop-blur-xs",
                 quickChatSurface ? "bg-background/90" : "bg-background/70",
               )}
               leadingActions={

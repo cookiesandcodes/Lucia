@@ -72,9 +72,9 @@
       "typeInvalid": "PNG, JPEG 또는 WebP 이미지를 하나 선택하세요."
     },
     "import": {
-      "description": "Animama 아바타 효과 편집 문서를 붙여 넣으세요. 이미지 데이터는 다시 선택해야 합니다.",
+      "description": "Lucia 아바타 효과 편집 문서를 붙여 넣으세요. 이미지 데이터는 다시 선택해야 합니다.",
       "earlierFormat": "이 문서는 이전 아바타 효과 편집 형식이라 이 크리에이터에서 더 이상 열 수 없습니다. 대신 라이브러리에서 저장된 효과를 여세요.",
-      "notDocument": "Animama 아바타 효과 편집 문서가 아닙니다.",
+      "notDocument": "Lucia 아바타 효과 편집 문서가 아닙니다.",
       "reselectImages": "저장하기 전에 가져온 문서의 이미지를 다시 선택하세요.",
       "title": "아바타 효과 JSON 가져오기"
     },
@@ -690,15 +690,15 @@
       "unreadable": "이 이미지는 읽을 수 있는 PNG, JPEG 또는 WebP 파일이 아닙니다."
     },
     "import": {
-      "description": "Animama 장면 효과 편집 문서를 붙여 넣으세요. 비공개 이미지 데이터는 다시 선택해야 합니다.",
-      "notDocument": "Animama 장면 효과 편집 문서가 아닙니다.",
+      "description": "Lucia 장면 효과 편집 문서를 붙여 넣으세요. 비공개 이미지 데이터는 다시 선택해야 합니다.",
+      "notDocument": "Lucia 장면 효과 편집 문서가 아닙니다.",
       "reselectImages": "저장하기 전에 가져온 문서의 비공개 이미지를 다시 선택하세요.",
       "title": "장면 효과 JSON 가져오기",
       "unsupportedSchema": "지원하지 않는 장면 효과 편집 스키마입니다."
     },
     "items": {
       "addImage": "비공개 이미지 추가",
-      "emojiRemoved": "Animama는 더 이상 이모지 항목을 제공하지 않습니다. 저장하기 전에 각 항목을 스티커나 이미지로 바꾸거나 제거하세요.",
+      "emojiRemoved": "Lucia는 더 이상 이모지 항목을 제공하지 않습니다. 저장하기 전에 각 항목을 스티커나 이미지로 바꾸거나 제거하세요.",
       "empty": "스티커나 비공개 이미지를 추가하세요.",
       "missingEmoji": "이모지 없음",
       "moveDown": "{{name}} 아래로 이동",
@@ -841,8 +841,8 @@
       "gradientStopColor": "그라데이션 색상 정지점 색상은 여섯 자리 16진수로 지정하세요.",
       "imagesTooLarge": "비공개 장면 이미지는 합계 {{size}} 이하여야 합니다.",
       "imageType": "{{file}}은(는) PNG, JPEG, WebP, SVG가 아닙니다.",
-      "legacyEmoji": "{{label}}은(는) Animama에서 더 이상 제공하지 않는 이모지입니다. 스티커나 이미지로 바꾸거나 제거하세요.",
-      "legacyEmojiUnnamed": "이 항목은 Animama에서 더 이상 제공하지 않는 이모지입니다. 스티커나 이미지로 바꾸거나 제거하세요.",
+      "legacyEmoji": "{{label}}은(는) Lucia에서 더 이상 제공하지 않는 이모지입니다. 스티커나 이미지로 바꾸거나 제거하세요.",
+      "legacyEmojiUnnamed": "이 항목은 Lucia에서 더 이상 제공하지 않는 이모지입니다. 스티커나 이미지로 바꾸거나 제거하세요.",
       "lineColor": "선 색상은 여섯 자리 16진수로 지정하세요.",
       "manualTarget": "직접 지정한 영역은 정규화된 뷰포트 안에 있어야 합니다.",
       "minAboveMax": "{{setting}}: 최솟값은 최댓값보다 클 수 없습니다.",

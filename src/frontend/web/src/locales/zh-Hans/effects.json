@@ -72,9 +72,9 @@
       "typeInvalid": "请选择一张 PNG、JPEG 或 WebP 图像。"
     },
     "import": {
-      "description": "粘贴 Animama 形象特效编辑文档。需要重新选择图像数据。",
+      "description": "粘贴 Lucia 形象特效编辑文档。需要重新选择图像数据。",
       "earlierFormat": "此文档使用旧版形象特效编辑格式，本创作器已无法打开。请改为从资源库打开已保存的特效。",
-      "notDocument": "这不是 Animama 形象特效编辑文档。",
+      "notDocument": "这不是 Lucia 形象特效编辑文档。",
       "reselectImages": "保存前请重新选择导入文档中的图像。",
       "title": "导入形象特效 JSON"
     },
@@ -690,15 +690,15 @@
       "unreadable": "此图像不是可读取的 PNG、JPEG 或 WebP 文件。"
     },
     "import": {
-      "description": "粘贴 Animama 场景特效编辑文档。需要重新选择私有图像数据。",
-      "notDocument": "这不是 Animama 场景特效编辑文档。",
+      "description": "粘贴 Lucia 场景特效编辑文档。需要重新选择私有图像数据。",
+      "notDocument": "这不是 Lucia 场景特效编辑文档。",
       "reselectImages": "保存前请重新选择导入文档中的私有图像。",
       "title": "导入场景特效 JSON",
       "unsupportedSchema": "不支持此场景特效编辑架构。"
     },
     "items": {
       "addImage": "添加私有图像",
-      "emojiRemoved": "Animama 已不再提供表情符号项目。保存前请将每个项目替换为贴纸或图片，或将其移除。",
+      "emojiRemoved": "Lucia 已不再提供表情符号项目。保存前请将每个项目替换为贴纸或图片，或将其移除。",
       "empty": "请添加贴纸或私有图像。",
       "missingEmoji": "缺少表情符号",
       "moveDown": "将{{name}}下移",
@@ -841,8 +841,8 @@
       "gradientStopColor": "请为渐变色标选择六位十六进制颜色。",
       "imagesTooLarge": "场景私有图像总计不能超过 {{size}}。",
       "imageType": "{{file}} 不是 PNG、JPEG、WebP 或 SVG。",
-      "legacyEmoji": "{{label}} 是 Animama 已不再提供的表情符号。请将其替换为贴纸或图片，或将其移除。",
-      "legacyEmojiUnnamed": "此项目是 Animama 已不再提供的表情符号。请将其替换为贴纸或图片，或将其移除。",
+      "legacyEmoji": "{{label}} 是 Lucia 已不再提供的表情符号。请将其替换为贴纸或图片，或将其移除。",
+      "legacyEmojiUnnamed": "此项目是 Lucia 已不再提供的表情符号。请将其替换为贴纸或图片，或将其移除。",
       "lineColor": "请为线条选择六位十六进制颜色。",
       "manualTarget": "手动区域必须位于标准化视口之内。",
       "minAboveMax": "{{setting}}：最小值不能超过最大值。",

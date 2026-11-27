@@ -90,7 +90,7 @@ export const Route = createRootRouteWithContext<AppRouterContext>()({
     const t = getI18n().getFixedT(null, "app");
     return {
       meta: [
-        { title: "Animama" },
+        { title: "Lucia" },
         { name: "description", content: t("meta.description") },
       ],
     };

@@ -177,7 +177,7 @@ export function sceneDefinitionLimitIssues(
         typeof rawLabel === "string" && rawLabel.trim() ? rawLabel : null;
       issues.push({
         field: `${field}.${index}`,
-        message: `${label ?? "This item"} is an emoji, which Animama no longer provides. Replace it with a sticker or image, or remove it.`,
+        message: `${label ?? "This item"} is an emoji, which Lucia no longer provides. Replace it with a sticker or image, or remove it.`,
         problem: { kind: "legacyEmoji", label },
       });
     });

@@ -167,7 +167,7 @@
     "chooseFile": "Choose JSON file",
     "clipImported": "Anima Pose Clip imported.",
     "clipImportedDetail": "Anima Pose Clip imported. Map any unresolved effects or sounds below.",
-    "description": "Open an animaPoseClip/2.0 file directly or restore an Animama typed project with exact dependency pins.",
+    "description": "Open an animaPoseClip/2.0 file directly or restore an Lucia typed project with exact dependency pins.",
     "failed": "The JSON could not be imported.",
     "importPasted": "Import pasted JSON",
     "pasteLabel": "Creator JSON import",

@@ -164,7 +164,7 @@
     "chooseFile": "JSON 파일 선택",
     "clipImported": "Anima 포즈 클립을 가져왔습니다.",
     "clipImportedDetail": "Anima 포즈 클립을 가져왔습니다. 해결되지 않은 효과나 사운드는 아래에서 연결하세요.",
-    "description": "animaPoseClip/2.0 파일을 바로 열거나, 종속 항목이 정확히 고정된 Animama 형식 프로젝트를 복원합니다.",
+    "description": "animaPoseClip/2.0 파일을 바로 열거나, 종속 항목이 정확히 고정된 Lucia 형식 프로젝트를 복원합니다.",
     "failed": "JSON을 가져올 수 없습니다.",
     "importPasted": "붙여 넣은 JSON 가져오기",
     "pasteLabel": "크리에이터 JSON 가져오기",

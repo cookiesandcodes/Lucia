@@ -16,7 +16,7 @@ describe("package transport failures", () => {
     await expect(packageImportApi.operation("operation")).rejects.toMatchObject(
       {
         code: "package_transport_unavailable",
-        message: "Animama could not be reached. Check the local app and retry.",
+        message: "Lucia could not be reached. Check the local app and retry.",
       },
     );
   });

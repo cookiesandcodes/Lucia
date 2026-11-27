@@ -20,16 +20,16 @@
       "tryRecovery": "Try recovery"
     },
     "ineligible": {
-      "description": "This account is not eligible for hosted Animama. Check your account access or contact the operator.",
+      "description": "This account is not eligible for hosted Lucia. Check your account access or contact the operator.",
       "title": "Account access is not available"
     },
     "loading": {
-      "title": "Preparing Animama…"
+      "title": "Preparing Lucia…"
     },
     "messages": {
       "accountSetupFinishing": "Finishing setting up your account…",
       "accountSetupRunning": "Setting up your account…",
-      "cleanupFailed": "Animama could not finish clearing the previous session from this browser. Reload the page, or try again to continue.",
+      "cleanupFailed": "Lucia could not finish clearing the previous session from this browser. Reload the page, or try again to continue.",
       "incompatibleCapabilities": "This hosted runtime has incompatible application capabilities.",
       "signInNotFinished": "Sign-in did not finish. Please try again.",
       "signInNotStarted": "Sign-in could not be started. Please try again.",
@@ -37,7 +37,7 @@
       "updateRequired": "This hosted runtime needs an application update."
     },
     "recovery": {
-      "description": "Animama could not finish preparing your account. Try recovery to continue.",
+      "description": "Lucia could not finish preparing your account. Try recovery to continue.",
       "title": "Your account needs recovery"
     },
     "restricted": {
@@ -46,21 +46,21 @@
     },
     "signInRequired": {
       "description": "Sign in to access your Animas, chats and Library.",
-      "title": "Sign in to Animama"
+      "title": "Sign in to Lucia"
     },
     "signOutIncomplete": {
-      "description": "Animama closed this view, but your account may still be signed in. Try again to finish signing out.",
+      "description": "Lucia closed this view, but your account may still be signed in. Try again to finish signing out.",
       "title": "Sign-out did not complete"
     },
     "unavailable": {
-      "description": "Animama could not reach the runtime. Please try again.",
+      "description": "Lucia could not reach the runtime. Please try again.",
       "localTitle": "Local runtime unavailable",
       "title": "Runtime unavailable"
     }
   },
   "animas": {
     "creationUnavailable": {
-      "description": "This Animama runtime does not offer creating new Animas.",
+      "description": "This Lucia runtime does not offer creating new Animas.",
       "title": "Anima creation is not available"
     },
     "resolving": {
@@ -73,7 +73,7 @@
     }
   },
   "connection": {
-    "requestNotSent": "Animama is reconnecting. This request has not been sent."
+    "requestNotSent": "Lucia is reconnecting. This request has not been sent."
   },
   "dictation": {
     "errors": {
@@ -113,13 +113,13 @@
   },
   "launch": {
     "failed": {
-      "description": "Animama could not load your Animas or saved selection. Please try again.",
+      "description": "Lucia could not load your Animas or saved selection. Please try again.",
       "title": "Your Anima could not be opened"
     },
     "opening": "Opening your Anima…"
   },
   "meta": {
-    "description": "Animama, your AI avatar companion."
+    "description": "Lucia, your AI avatar companion."
   },
   "modelDownloads": {
     "failed": "{{item}} download failed",
@@ -133,7 +133,7 @@
     "ready": "{{item}} ready"
   },
   "notFound": {
-    "description": "This address does not lead to an Animama page.",
+    "description": "This address does not lead to an Lucia page.",
     "eyebrow": "Not found",
     "title": "Page not found"
   },

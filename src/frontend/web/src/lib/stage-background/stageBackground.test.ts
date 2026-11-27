@@ -63,11 +63,11 @@ describe("stage background", () => {
   });
 
   it("reads the stored choice and defaults by theme", () => {
-    expect(stageSceneChoice(null, "light")).toBe("dreamy");
-    expect(stageSceneChoice(null, "dark")).toBe("sakura");
+    expect(stageSceneChoice(null, "light")).toBe("none");
+    expect(stageSceneChoice(null, "dark")).toBe("none");
     expect(
       stageSceneChoice({ presentation: { stage_background: "x" } }, "dark"),
-    ).toBe("sakura");
+    ).toBe("none");
     expect(
       stageSceneChoice(
         { presentation: { stage_background: "dreamy" } },

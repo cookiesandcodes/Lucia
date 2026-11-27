@@ -164,7 +164,7 @@
     "chooseFile": "JSON ファイルを選択",
     "clipImported": "Anima ポーズクリップをインポートしました。",
     "clipImportedDetail": "Anima ポーズクリップをインポートしました。未解決のエフェクトやサウンドは下で割り当ててください。",
-    "description": "animaPoseClip/2.0 ファイルを直接開くか、依存関係を正確に固定した Animama の型付きプロジェクトを復元します。",
+    "description": "animaPoseClip/2.0 ファイルを直接開くか、依存関係を正確に固定した Lucia の型付きプロジェクトを復元します。",
     "failed": "JSON をインポートできませんでした。",
     "importPasted": "貼り付けた JSON をインポート",
     "pasteLabel": "クリエイター JSON のインポート",

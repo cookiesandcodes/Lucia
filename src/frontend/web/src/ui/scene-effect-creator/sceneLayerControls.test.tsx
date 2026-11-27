@@ -88,7 +88,7 @@ const legacy: SceneEffectEditorMarqueeItem = {
 };
 
 describe("Scene item editor", () => {
-  it("offers the Animama sticker set by family, with thumbnails, and no Twemoji", () => {
+  it("offers the Lucia sticker set by family, with thumbnails, and no Twemoji", () => {
     const { element } = render([]);
     const text = element.textContent ?? "";
     for (const { family } of sceneStickerFamilies())
@@ -134,7 +134,7 @@ describe("Scene item editor", () => {
     const text = element.textContent ?? "";
     expect(text).toContain("Missing");
     expect(text).toContain(
-      "Animama no longer provides emoji items. Replace each with a sticker or image, or remove it, before saving.",
+      "Lucia no longer provides emoji items. Replace each with a sticker or image, or remove it, before saving.",
     );
     act(() =>
       (

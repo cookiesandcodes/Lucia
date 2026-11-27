@@ -6,6 +6,6 @@
     "show": "Show"
   },
   "connection": {
-    "reconnecting": "Reconnecting to Animama. Requests are paused; saved creator drafts are kept if you reload, unsent chat text is not."
+    "reconnecting": "Reconnecting to Lucia. Requests are paused; saved creator drafts are kept if you reload, unsent chat text is not."
   }
 }

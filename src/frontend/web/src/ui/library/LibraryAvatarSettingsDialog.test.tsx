@@ -336,7 +336,7 @@ describe("Library Avatar settings", () => {
     expect(select("Materials")).toBeNull();
     expect(document.body.textContent).toContain("Open diagnostics");
     expect(document.body.textContent).toContain(
-      "See what Animama found in Mika.",
+      "See what Lucia found in Mika.",
     );
     // The hosted app never reads the settings route or the file for them.
     expect(mocks.getAvatarSettings).not.toHaveBeenCalled();

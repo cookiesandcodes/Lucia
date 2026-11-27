@@ -119,7 +119,7 @@
       "tooLarge": "{{name}} is larger than {{size}}. Choose a smaller image.",
       "tooMany_one": "A message can carry up to {{count}} image.",
       "tooMany_other": "A message can carry up to {{count}} images.",
-      "unsupportedFormat": "{{name}} is in a format Animama can't read. Convert it to JPEG or PNG and try again."
+      "unsupportedFormat": "{{name}} is in a format Lucia can't read. Convert it to JPEG or PNG and try again."
     },
     "model": {
       "back": "Back to model and reasoning",

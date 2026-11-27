@@ -167,7 +167,7 @@ export function useLocalRuntime(): LocalRuntimeContextValue {
         : {
             status: "recoverable-error",
             message:
-              admission.message ?? "Animama's local runtime is unavailable.",
+              admission.message ?? "Lucia's local runtime is unavailable.",
           };
   return {
     state,

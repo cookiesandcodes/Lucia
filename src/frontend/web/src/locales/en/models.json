@@ -15,19 +15,19 @@
   },
   "chatgptPlan": {
     "background": {
-      "description": "Animama turns episode notes into memories by itself. With this on, that work counts toward your plan's usage.",
+      "description": "Lucia turns episode notes into memories by itself. With this on, that work counts toward your plan's usage.",
       "label": "Let automatic memory updates use my plan"
     },
     "beginFailed": "Couldn't start the sign-in. Try again.",
     "confirmation": {
       "background": "Also let automatic memory updates use my plan",
       "backgroundHint": "You can change this later in App Settings → Models.",
-      "description": "Eligible AI requests in Animama now use your ChatGPT plan: chats with plan models, chat titles and summaries, and memory updates you start. Review and limit this usage in ChatGPT's settings.",
+      "description": "Eligible AI requests in Lucia now use your ChatGPT plan: chats with plan models, chat titles and summaries, and memory updates you start. Review and limit this usage in ChatGPT's settings.",
       "gotIt": "Got it",
       "title": "You're using your ChatGPT plan"
     },
     "continue": "Continue with ChatGPT",
-    "description": "Complete eligible AI requests in Animama with the usage included in your ChatGPT plan, without an API key. Animama charges nothing for it.",
+    "description": "Complete eligible AI requests in Lucia with the usage included in your ChatGPT plan, without an API key. Lucia charges nothing for it.",
     "enablePlanUse": "Enable plan use",
     "failure": {
       "declined": "Sign-in was cancelled at OpenAI. You can try again, or use another model connection.",
@@ -57,11 +57,11 @@
     "signInRequired": "OpenAI ended this session. Sign in again to keep using your plan.",
     "signOut": "Sign out",
     "signOutFailed": "Couldn't sign out. Try again.",
-    "signOutUnconfirmed": "You're signed out in Animama, but OpenAI didn't confirm that the session ended. You can disconnect Animama in ChatGPT's settings.",
+    "signOutUnconfirmed": "You're signed out in Lucia, but OpenAI didn't confirm that the session ended. You can disconnect Lucia in ChatGPT's settings.",
     "title": "Use your ChatGPT plan",
     "unavailable": {
-      "remoteOrigin": "Sign in from a browser on the computer running Animama: OpenAI can only send you back to that computer.",
-      "secureStorage": "Secure storage isn't available, so Animama can't keep a ChatGPT sign-in. Restart Animama and try again."
+      "remoteOrigin": "Sign in from a browser on the computer running Lucia: OpenAI can only send you back to that computer.",
+      "secureStorage": "Secure storage isn't available, so Lucia can't keep a ChatGPT sign-in. Restart Lucia and try again."
     },
     "waiting": "Finish signing in in your browser. This page continues by itself."
   },
@@ -229,7 +229,7 @@
     "unavailableWaiting": "The chosen model is unavailable, so this waits until it is available again."
   },
   "downloadsEnded": {
-    "note": "Animama no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads."
+    "note": "Lucia no longer offers model downloads. Anything already downloaded keeps working; chat, Avatars and the built-in voices need no downloads."
   },
   "embeddings": {
     "current": "Stored files and archives are embedded with this model.",

@@ -20,16 +20,16 @@
       "tryRecovery": "嘗試復原"
     },
     "ineligible": {
-      "description": "此帳號無法使用代管版 Animama。請檢查帳號存取權限，或聯絡營運方。",
+      "description": "此帳號無法使用代管版 Lucia。請檢查帳號存取權限，或聯絡營運方。",
       "title": "無法存取帳號"
     },
     "loading": {
-      "title": "正在準備 Animama…"
+      "title": "正在準備 Lucia…"
     },
     "messages": {
       "accountSetupFinishing": "正在完成帳號設定…",
       "accountSetupRunning": "正在設定帳號…",
-      "cleanupFailed": "Animama 未能從此瀏覽器完全清除上一個工作階段。請重新載入頁面，或重試以繼續。",
+      "cleanupFailed": "Lucia 未能從此瀏覽器完全清除上一個工作階段。請重新載入頁面，或重試以繼續。",
       "incompatibleCapabilities": "此代管執行環境的功能與應用程式不相容。",
       "signInNotFinished": "登入未完成。請再試一次。",
       "signInNotStarted": "無法開始登入。請再試一次。",
@@ -37,7 +37,7 @@
       "updateRequired": "需要更新應用程式才能使用此代管執行環境。"
     },
     "recovery": {
-      "description": "Animama 未能完成帳號準備。請嘗試復原以繼續。",
+      "description": "Lucia 未能完成帳號準備。請嘗試復原以繼續。",
       "title": "你的帳號需要復原"
     },
     "restricted": {
@@ -46,21 +46,21 @@
     },
     "signInRequired": {
       "description": "登入後即可使用你的 Anima、聊天和資源庫。",
-      "title": "登入 Animama"
+      "title": "登入 Lucia"
     },
     "signOutIncomplete": {
-      "description": "Animama 已關閉此畫面，但你的帳號可能仍處於登入狀態。請重試以完成登出。",
+      "description": "Lucia 已關閉此畫面，但你的帳號可能仍處於登入狀態。請重試以完成登出。",
       "title": "登出未完成"
     },
     "unavailable": {
-      "description": "Animama 無法連線至執行環境。請再試一次。",
+      "description": "Lucia 無法連線至執行環境。請再試一次。",
       "localTitle": "無法使用本機執行環境",
       "title": "無法使用執行環境"
     }
   },
   "animas": {
     "creationUnavailable": {
-      "description": "此 Animama 執行環境不支援建立新的 Anima。",
+      "description": "此 Lucia 執行環境不支援建立新的 Anima。",
       "title": "無法建立 Anima"
     },
     "resolving": {
@@ -73,7 +73,7 @@
     }
   },
   "connection": {
-    "requestNotSent": "Animama 正在重新連線。此請求尚未送出。"
+    "requestNotSent": "Lucia 正在重新連線。此請求尚未送出。"
   },
   "dictation": {
     "errors": {
@@ -113,13 +113,13 @@
   },
   "launch": {
     "failed": {
-      "description": "Animama 無法載入你的 Anima 或已儲存的選擇。請再試一次。",
+      "description": "Lucia 無法載入你的 Anima 或已儲存的選擇。請再試一次。",
       "title": "無法開啟你的 Anima"
     },
     "opening": "正在開啟你的 Anima…"
   },
   "meta": {
-    "description": "Animama，你的 AI 虛擬形象夥伴。"
+    "description": "Lucia，你的 AI 虛擬形象夥伴。"
   },
   "modelDownloads": {
     "items": {
@@ -133,7 +133,7 @@
     "failed": "{{item}}下載失敗"
   },
   "notFound": {
-    "description": "此網址沒有對應的 Animama 頁面。",
+    "description": "此網址沒有對應的 Lucia 頁面。",
     "eyebrow": "找不到",
     "title": "找不到頁面"
   },

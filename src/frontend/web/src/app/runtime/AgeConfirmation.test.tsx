@@ -108,7 +108,7 @@ describe("hosted 18+ confirmation", () => {
     expect(view.inert()).toBe(true);
     expect(document.body.textContent).toContain("Before you start");
     expect(document.querySelector('[role="note"]')?.textContent).toBe(
-      "Animama on the web is in beta. The desktop app gives the best experience.",
+      "Lucia on the web is in beta. The desktop app gives the best experience.",
     );
     // Hosted accounts accept the Terms at sign-up, not here.
     expect(document.body.textContent).not.toContain("Terms of Service");
@@ -139,7 +139,7 @@ describe("hosted 18+ confirmation", () => {
     const view = render(HostedAgeConfirmation);
     await act(async () => view.button("I'm under 18")!.click());
     expect(document.body.textContent).toContain(
-      "Animama is only for adults 18 and older.",
+      "Lucia is only for adults 18 and older.",
     );
     expect(view.button("Go back")).toBeUndefined();
     await act(async () => view.button("Sign out")!.click());

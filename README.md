@@ -20,7 +20,13 @@
   November 18, 2026 · Animama has officially launched and is open source
 </p>
 
-# Animama
+# Lucia
+
+Lucia is a personal desktop-companion fork of Animama, with an Odysseus-Lucia
+visual identity. The development frontend uses Lucia branding and a navy,
+silver and ice-blue theme. Run `preview-ui.command` for the UI-only preview.
+Upstream links, release notes and feature documentation below refer to Animama;
+original licensing and attribution are retained.
 
 Your new desk buddy is an Anima.
 

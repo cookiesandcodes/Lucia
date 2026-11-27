@@ -117,7 +117,7 @@ describe("Library sharing", () => {
     expect(page).toContain('accept=".zip"');
     expect(buttons.has("Import")).toBe(true);
     expect(buttons.has("Export")).toBe(true);
-    expect(page).toContain("local Animama application");
+    expect(page).toContain("local Lucia application");
     expect(page).not.toContain("Files stay on your device");
   });
   it("starts the chosen flow through controlled callbacks", () => {
@@ -315,7 +315,7 @@ describe("Library sharing", () => {
     );
     expect(html(review())).not.toContain("cannot show");
     expect(html(review(["avatar_extension_unsupported"]))).toContain(
-      "Lark will be imported, but this version of Animama cannot show it yet",
+      "Lark will be imported, but this version of Lucia cannot show it yet",
     );
   });
   it("does not offer replacement or discard for an unconfirmed commit", () => {
